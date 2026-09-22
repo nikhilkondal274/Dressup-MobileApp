@@ -22,7 +22,7 @@ const OnboardingScreen3 = () => {
       <View>
 
         <Image
-        source={require('../assets/Images/Boarding1.png')}
+        source={require('../assets/Images/ThirdScreen.png')}
         style={styles.modelImage}
         
       />
@@ -53,12 +53,13 @@ const OnboardingScreen3 = () => {
 
      
       <View style={styles.categories}>
-        <Text style={styles.suitcategory}>SUITS</Text>
-        <Text style={styles.lehngacategory}>LEHENGAS</Text>
-        <Text style={styles.plazocategory}>PLAZO SUITS</Text>
-        <Text style={styles.indocategory}>INDO - WESTERN</Text>
-        <Text style={styles.category}>KASHMIRI SUITS</Text>
-        <Text style={styles.category}>& MORE</Text>
+
+        <Text style={styles.suitcategory}>TRADITIONAL</Text>
+        <Text style={styles.lehngacategory}>MODERN</Text>
+        <Text style={styles.plazocategory}>LUXURY</Text>
+        <Text style={styles.indocategory}>EVERYDAY</Text>
+        <Text style={styles.category}>FOR EVERY YOU</Text>
+        
       </View>
 
       </View>
@@ -69,9 +70,9 @@ const OnboardingScreen3 = () => {
 
      
       <View style={styles.pagination}>
+        <View style={styles.dot} />
+        <View style={styles.dot} />
         <View style={styles.activeDot} />
-        <View style={styles.dot} />
-        <View style={styles.dot} />
       </View>
 
       
@@ -132,7 +133,7 @@ const styles = StyleSheet.create({
     borderTopWidth: 1,
     fontSize: 12,
     paddingVertical: 5,
-    width:'35',
+    width:'70',
   },
   lehngacategory:{
     borderTopColor: '#D99A43',

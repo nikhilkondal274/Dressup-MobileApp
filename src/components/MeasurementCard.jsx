@@ -2,10 +2,15 @@ import {
   View,
   Text,
   StyleSheet,
+  Image
 } from 'react-native';
+  
 
-import { BlurView } from '@react-native-community/blur';
-import Logo from '../assets/Images/Logo.svg';
+import Scantag from '../assets/Icons/Scantag.svg';
+import Top from '../assets/Icons/Top.svg';
+import Tick from '../assets/Icons/Tick.svg';
+import More from '../assets/Icons/More.svg';
+
 
 
 
@@ -13,19 +18,19 @@ const MeasurementCard = () => {
   return (
     <View style={styles.cardWrapper}>
 
-      <BlurView
+      {/* <BlurView
         style={StyleSheet.absoluteFill}
         blurType="light"
         blurAmount={2}
         reducedTransparencyFallbackColor="rgba(255,255,255,0.75)"
-      />
+      /> */}
 
       {/* Transparent Glass Overlay */}
       <View style={styles.glassOverlay} />
 
       {/* Scan Icon */}
       <View style={styles.scanIcon}>
-        <Text style={styles.scanSymbol}>⌗</Text>
+        <Scantag width={24} height={24}/>
       </View>
 
       {/* AI Measurement */}
@@ -39,15 +44,29 @@ const MeasurementCard = () => {
 
       {/* Body Measurement Placeholder */}
       <View style={styles.bodyArea}>
-  <Logo width={70} height={100} />
-</View>
+
+          <Image
+            source={require('../assets/Images/AiMeasure.png')}
+            style={{
+              width: 70,
+              height: 100,
+              resizeMode: 'contain',
+            }}
+          />
+        
+
+
+        </View>
+
+
+
 
       {/* Benefits */}
       <View style={styles.benefits}>
 
         <View style={styles.benefitItem}>
           <View style={styles.smallIcon}>
-            <Text>♟</Text>
+            <Top/>
           </View>
 
           <Text style={styles.benefitText}>
@@ -58,7 +77,7 @@ const MeasurementCard = () => {
 
         <View style={styles.benefitItem}>
           <View style={styles.smallIcon}>
-            <Text>♙</Text>
+            <Tick/>
           </View>
 
           <Text style={styles.benefitText}>
@@ -69,7 +88,7 @@ const MeasurementCard = () => {
 
         <View style={styles.benefitItem}>
           <View style={styles.smallIcon}>
-            <Text>✦</Text>
+            <More/>
           </View>
 
           <Text style={styles.benefitText}>
@@ -95,7 +114,7 @@ const styles = {
     overflow: 'hidden',
 
     borderWidth: 1,
-    borderColor: 'rgba(255, 255, 255, 0.65)',
+    borderColor: 'rgba(255, 255, 255, 0.77)',
 
     padding: 20,
 
@@ -131,7 +150,6 @@ const styles = {
 
     color: '#242424',
 
-    zIndex: 2,
   },
 
   degree: {
@@ -149,7 +167,7 @@ const styles = {
     position: 'absolute',
 
     right: 15,
-    top: 45,
+    top: 15,
 
     width: 80,
     height: 110,
