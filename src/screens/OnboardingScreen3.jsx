@@ -76,7 +76,7 @@ const OnboardingScreen3 = () => {
       </View>
 
       
-      <TouchableOpacity onPress={() => navigation.navigate('OnboardingScreen2')} style={styles.nextButton}>
+      <TouchableOpacity onPress={() => navigation.navigate('WelcomeScreen')} style={styles.nextButton}>
         <Text style={styles.nextText}>Next</Text>
         <Text style={styles.arrow}>→</Text>
       </TouchableOpacity>

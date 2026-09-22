@@ -5,8 +5,10 @@ import SplashScreen from './src/screens/SplashScreen';
 import OnboardingScreen from './src/screens/OnboardingScreen';
 import OnboardingScreen2 from './src/screens/OnboardingScreen2';
 import OnboardingScreen3 from './src/screens/OnboardingScreen3';
-
-import React from 'react'
+import WelcomeScreen from './src/screens/WelcomeScreen';
+import AddNumber from './src/screens/AddNumber';
+import OtpScreen from './src/screens/OtpScreen';
+import React from 'react' 
 
 
 
@@ -20,6 +22,10 @@ const App = () => {
         <Stack.Screen name="OnboardingScreen" component={OnboardingScreen}  />
         <Stack.Screen name="OnboardingScreen2" component={OnboardingScreen2}  />
         <Stack.Screen name="OnboardingScreen3" component={OnboardingScreen3}  />
+        <Stack.Screen name="WelcomeScreen" component={WelcomeScreen}  />
+        <Stack.Screen name="AddNumber" component={AddNumber}  />
+        <Stack.Screen name="OtpScreen" component={OtpScreen}  />
+
         
       </Stack.Navigator>
     </NavigationContainer>

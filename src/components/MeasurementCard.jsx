@@ -11,6 +11,8 @@ import Top from '../assets/Icons/Top.svg';
 import Tick from '../assets/Icons/Tick.svg';
 import More from '../assets/Icons/More.svg';
 
+import LinearGradient from 'react-native-linear-gradient';
+
 
 
 
@@ -65,6 +67,18 @@ const MeasurementCard = () => {
       <View style={styles.benefits}>
 
         <View style={styles.benefitItem}>
+          <LinearGradient
+    colors={[
+      'rgba(255,255,255,0.85)',
+      'rgba(255,255,255,0.55)',
+      'rgba(255,255,255,0.15)',
+      'rgba(255,255,255,0.00)',
+    ]}
+    locations={[0, 0.4, 0.75, 1]}
+    start={{ x: 0, y: 0.5 }}
+    end={{ x: 1, y: 0.5 }}
+    style={StyleSheet.absoluteFill}
+  />
           <View style={styles.smallIcon}>
             <Top/>
           </View>
@@ -76,6 +90,18 @@ const MeasurementCard = () => {
 
 
         <View style={styles.benefitItem}>
+          <LinearGradient
+    colors={[
+      'rgba(255,255,255,0.85)',
+      'rgba(255,255,255,0.55)',
+      'rgba(255,255,255,0.15)',
+      'rgba(255,255,255,0.00)',
+    ]}
+    locations={[0, 0.4, 0.75, 1]}
+    start={{ x: 0, y: 0.5 }}
+    end={{ x: 1, y: 0.5 }}
+    style={StyleSheet.absoluteFill}
+  />
           <View style={styles.smallIcon}>
             <Tick/>
           </View>
@@ -86,7 +112,22 @@ const MeasurementCard = () => {
         </View>
 
 
+
+
+
         <View style={styles.benefitItem}>
+          <LinearGradient
+    colors={[
+      'rgba(255,255,255,0.85)',
+      'rgba(255,255,255,0.55)',
+      'rgba(255,255,255,0.15)',
+      'rgba(255,255,255,0.00)',
+    ]}
+    locations={[0, 0.4, 0.75, 1]}
+    start={{ x: 0, y: 0.5 }}
+    end={{ x: 1, y: 0.5 }}
+    style={StyleSheet.absoluteFill}
+  />
           <View style={styles.smallIcon}>
             <More/>
           </View>
@@ -95,6 +136,9 @@ const MeasurementCard = () => {
             More Confidence
           </Text>
         </View>
+
+
+
 
       </View>
 
@@ -114,11 +158,11 @@ const styles = {
     overflow: 'hidden',
 
     borderWidth: 1,
-    borderColor: 'rgba(255, 255, 255, 0.77)',
+    borderColor: 'rgba(255, 255, 255, 0.32)',
 
     padding: 20,
 
-    backgroundColor: 'rgba(255,255,255,0.15)',
+    backgroundColor: 'rgba(238, 238, 238, 0.55)',
 
    
   },
@@ -192,35 +236,41 @@ const styles = {
     zIndex: 2,
   },
 
-  benefitItem: {
-    height: 38,
+benefitItem: {
+  width: 175,
+  height: 38,
 
-    borderRadius: 20,
+  borderRadius: 20,
+  overflow: 'hidden',
 
-    flexDirection: 'row',
-    alignItems: 'center',
+  flexDirection: 'row',
+  alignItems: 'center',
 
-    paddingHorizontal: 7,
+  paddingHorizontal: 7,
+},
 
-    backgroundColor: 'rgba(255,255,255,0.55)',
+smallIcon: {
+  width: 30,
+  height: 30,
+  borderRadius: 15,
 
-    borderWidth: 1,
-    borderColor: 'rgba(255,255,255,0.75)',
+  backgroundColor: '#FFFFFF',
+
+  alignItems: 'center',
+  justifyContent: 'center',
+
+  marginRight: 8,
+
+  elevation: 3,
+
+  shadowColor: '#000',
+  shadowOpacity: 0.12,
+  shadowRadius: 5,
+  shadowOffset: {
+    width: 0,
+    height: 2,
   },
-
-  smallIcon: {
-    width: 28,
-    height: 28,
-
-    borderRadius: 14,
-
-    backgroundColor: 'rgba(255,255,255,0.9)',
-
-    alignItems: 'center',
-    justifyContent: 'center',
-
-    marginRight: 8,
-  },
+},
 
   benefitText: {
     fontSize: 11,
