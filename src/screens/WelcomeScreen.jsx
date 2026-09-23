@@ -52,7 +52,7 @@ const WelcomeScreen = () => {
         </View>
 
         
-        <TouchableOpacity style={styles.skipButton}>
+        <TouchableOpacity onPress={()=>{navigation.navigate('HomeScreen')}} style={styles.skipButton}>
           <Text style={styles.skipText}>Skip</Text>
         </TouchableOpacity>
 
