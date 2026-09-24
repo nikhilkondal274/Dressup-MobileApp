@@ -6,7 +6,7 @@ import DailyDrops from '../components/DailyDrops';
 import CoupleTwinning from '../components/CoupleTwinning';
 import DailyDropsGrid from '../components/DailyDropsGrid';
 import { SafeAreaView } from 'react-native-safe-area-context';
-import BottomNavbar from '../components/BottomNavbar';
+
 
 
 
@@ -111,31 +111,7 @@ onPress={() => navigation.navigate('CoupleCollection')}/>
 
 </ScrollView>
 
-<BottomNavbar
 
-    activeTab="Explore"
-
-    onExplorePress={() =>
-      navigation.navigate('Home')
-    }
-
-    onCatalogPress={() =>
-      navigation.navigate('Catalog')
-    }
-
-    onScanPress={() =>
-      navigation.navigate('AIMeasurement')
-    }
-
-    onFamilyPress={() =>
-      navigation.navigate('Family')
-    }
-
-    onAccountPress={() =>
-      navigation.navigate('Profile')
-    }
-
-  />
 
 </SafeAreaView>
   )

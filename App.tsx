@@ -8,7 +8,10 @@ import OnboardingScreen3 from './src/screens/OnboardingScreen3';
 import WelcomeScreen from './src/screens/WelcomeScreen';
 import AddNumber from './src/screens/AddNumber';
 import OtpScreen from './src/screens/OtpScreen';
-import HomeScreen from './src/screens/HomeScreen';
+import BottomTabNavigator from './src/navigations/BottomTabNavigator';  
+import CatalogScreen from './src/screens/CatalogScreen';
+
+
 import React from 'react' 
 
 
@@ -26,8 +29,8 @@ const App = () => {
         <Stack.Screen name="WelcomeScreen" component={WelcomeScreen}  />
         <Stack.Screen name="AddNumber" component={AddNumber}  />
         <Stack.Screen name="OtpScreen" component={OtpScreen}  />
-        <Stack.Screen name="HomeScreen" component={HomeScreen}  />
-
+        <Stack.Screen name="CatalogScreen" component={CatalogScreen}  />
+        <Stack.Screen name="MainTabs" component={BottomTabNavigator} options={{ headerShown: false }}/>
         
       </Stack.Navigator>
     </NavigationContainer>

@@ -7,6 +7,7 @@ import {
   TouchableOpacity,
 } from 'react-native';
 
+
 const DailyDropsGrid = ({
   products = [],
   onProductPress,
@@ -92,6 +93,7 @@ const styles = StyleSheet.create({
   container: {
     marginTop: 28,
     paddingHorizontal: 16,
+    paddingBottom:120,
   },
 
   heading: {

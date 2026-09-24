@@ -6,12 +6,17 @@ import {
   TouchableOpacity,
 } from 'react-native';
 
-// Apne SVG paths ke according change kar lena
-import ExploreIcon from '../assets/Icons/Explore.svg';
-import CatalogIcon from '../assets/Icons/Catalog.svg';
-import ScanIcon from '../assets/Icons/Scantag.svg';
-import FamilyIcon from '../assets/Icons/Family.svg';
-import AccountIcon from '../assets/Icons/Account.svg';
+
+
+
+
+
+
+import Explore from '../assets/Icons/Explore.svg';
+import Catalog from '../assets/Icons/Catalog.svg';
+import ScanIcon from '../assets/Icons/ScanIcon.svg';
+import Family from '../assets/Icons/Family.svg';
+import Profile from '../assets/Icons/Profile.svg';
 
 
 const BottomNavbar = ({
@@ -35,11 +40,12 @@ const BottomNavbar = ({
           activeOpacity={0.7}
           onPress={onExplorePress}
         >
-          <ExploreIcon
-            width={25}
-            height={25}
+          <Explore
+            width={28}
+            height={28}
+            color={activeTab === 'Explore' ? '#004D35' : '#999999'}
           />
-
+    
           <Text
             style={[
               styles.tabText,
@@ -57,9 +63,10 @@ const BottomNavbar = ({
           activeOpacity={0.7}
           onPress={onCatalogPress}
         >
-          <CatalogIcon
+          <Catalog
             width={25}
             height={25}
+            color={activeTab === 'Catalog' ? '#004D35' : '#999999'}
           />
 
           <Text
@@ -83,9 +90,11 @@ const BottomNavbar = ({
           activeOpacity={0.7}
           onPress={onFamilyPress}
         >
-          <FamilyIcon
+          <Family
+          
             width={27}
             height={27}
+            color={activeTab === 'Family' ? '#004D35' : '#999999'}
           />
 
           <Text
@@ -105,9 +114,10 @@ const BottomNavbar = ({
           activeOpacity={0.7}
           onPress={onAccountPress}
         >
-          <AccountIcon
+          <Profile
             width={25}
             height={25}
+            color={activeTab === 'Profile' ? '#004D35' : '#999999'}
           />
 
           <Text
@@ -229,8 +239,8 @@ const styles = StyleSheet.create({
     top: 0,
     alignSelf: 'center',
 
-    width: 100,
-    height: 100,
+    width: 80,
+    height: 80,
 
     borderRadius: 50,
 
