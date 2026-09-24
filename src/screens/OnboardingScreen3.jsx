@@ -8,6 +8,7 @@ import {
 import Logo from '../assets/Images/Logo.svg';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useNavigation } from '@react-navigation/native';
+import RArrow from '../assets/Icons/RArrow.svg';
 
 
 const OnboardingScreen3 = () => {
@@ -76,9 +77,9 @@ const OnboardingScreen3 = () => {
       </View>
 
       
-      <TouchableOpacity onPress={() => navigation.navigate('OnboardingScreen2')} style={styles.nextButton}>
+      <TouchableOpacity onPress={() => navigation.navigate('WelcomeScreen')} style={styles.nextButton}>
         <Text style={styles.nextText}>Next</Text>
-        <Text style={styles.arrow}>→</Text>
+        <RArrow width={15} height={15} style={styles.arrow}/>
       </TouchableOpacity>
 
     </SafeAreaView >
