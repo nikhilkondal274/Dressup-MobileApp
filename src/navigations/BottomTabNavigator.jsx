@@ -13,12 +13,14 @@ import AIMeasurement from '../screens/AIMeasurement';
 import FamilyScreen from '../screens/FamilyScreen';
 import ProfileScreen from '../screens/ProfileScreen';
 
+
 // Icons
 import Explore from '../assets/Icons/Explore.svg';
 import Catalog from '../assets/Icons/Catalog.svg';
 import ScanIcon from '../assets/Icons/ScanIcon.svg';
 import Family from '../assets/Icons/Family.svg';
 import Profile from '../assets/Icons/Profile.svg';
+
 
 
 
@@ -42,6 +44,8 @@ const ScanButton = ({ children, onPress }) => {
 
 
 
+ 
+
 
 const BottomTabNavigator = () => {
   return (
@@ -54,7 +58,10 @@ const BottomTabNavigator = () => {
 
         tabBarHideOnKeyboard: true,
 
+        
         tabBarStyle: styles.tabBar,
+
+        
 
         tabBarLabelStyle: styles.tabLabel,
 
@@ -184,30 +191,33 @@ const styles = StyleSheet.create({
 
   // Main white navbar
   tabBar: {
-    position: 'absolute',
+  position: 'absolute',
 
-    height: 82,
+  height: 82,
 
-    backgroundColor: '#FFFFFF',
+  backgroundColor: '#FFFFFF',
 
-    borderTopLeftRadius: 28,
-    borderTopRightRadius: 28,
+  borderTopLeftRadius: 28,
+  borderTopRightRadius: 28,
 
-    borderTopWidth: 0,
+  borderTopWidth: 0,
 
-    paddingTop: 7,
-    paddingBottom: 8,
+  paddingTop: 7,
+  paddingBottom: 8,
 
-    elevation: 15,
+  elevation: 30,
 
-    shadowColor: '#000',
-    shadowOffset: {
-      width: 0,
-      height: -4,
-    },
-    shadowOpacity: 0.12,
-    shadowRadius: 12,
+  shadowColor: '#000',
+
+  shadowOffset: {
+    width: 0,
+    height: -15,
   },
+
+  shadowOpacity: 0.30,
+
+  shadowRadius: 25,
+},
 
 
   // EXPLORE / CATALOG / FAMILY / ACCOUNT

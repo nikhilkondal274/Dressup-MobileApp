@@ -6,6 +6,7 @@ import DailyDrops from '../components/DailyDrops';
 import CoupleTwinning from '../components/CoupleTwinning';
 import DailyDropsGrid from '../components/DailyDropsGrid';
 import { SafeAreaView } from 'react-native-safe-area-context';
+import { useNavigation } from '@react-navigation/native';
 
 
 
@@ -106,7 +107,7 @@ const HomeScreen = ({navigation}) => {
   <CoupleTwinning image={require('../assets/Images/CoupleImg.png')}
 onPress={() => navigation.navigate('CoupleCollection')}/>
 
-  <DailyDropsGrid
+  <DailyDropsGrid onProductPress={(item) => navigation.navigate('ProductDetailsScreen', { product: item, }) }
     products={gridProducts} />
 
 </ScrollView>
