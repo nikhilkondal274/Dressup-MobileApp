@@ -92,7 +92,7 @@ const styles = StyleSheet.create({
 
   container: {
     marginTop: 28,
-    paddingHorizontal: 16,
+    paddingHorizontal: 20,
     paddingBottom:120,
   },
 
@@ -100,8 +100,7 @@ const styles = StyleSheet.create({
     fontSize: 24,
     color: '#211E1B',
     marginBottom: 22,
-
-    // fontFamily: 'CormorantGaramond-SemiBold',
+    fontFamily: "serif",
   },
 
 
@@ -111,32 +110,28 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     flexWrap: 'wrap',
     justifyContent: 'space-between',
-    rowGap: 22,
+    rowGap: 20,
   },
 
 
   /* ---------------- PRODUCT ---------------- */
 
   productCard: {
-    width: '48%',
+    width: '47%',
+    borderRadius:12,
+    
   },
 
 
   /* ---------------- IMAGE ---------------- */
 
-  imageContainer: {
-    width: '100%',
-    aspectRatio: 0.92,
-
-    borderRadius: 12,
-    overflow: 'hidden',
-
-    backgroundColor: '#E8DDCD',
-  },
+  
 
   productImage: {
     width: '100%',
-    height: '100%',
+    height: '190',
+    borderRadius:12,
+
   },
 
 
@@ -169,7 +164,7 @@ const styles = StyleSheet.create({
 
   productName: {
     marginTop: 8,
-
+    fontFamily: "serif",
     fontSize: 14,
     color: '#28231F',
 

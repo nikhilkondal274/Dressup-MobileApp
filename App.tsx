@@ -10,6 +10,7 @@ import AddNumber from './src/screens/AddNumber';
 import OtpScreen from './src/screens/OtpScreen';
 import BottomTabNavigator from './src/navigations/BottomTabNavigator';  
 import CatalogScreen from './src/screens/CatalogScreen';
+import ProductDetailsScreen from'./src/screens/ProductDetailsScreen';
 
 
 import React from 'react' 
@@ -31,6 +32,7 @@ const App = () => {
         <Stack.Screen name="OtpScreen" component={OtpScreen}  />
         <Stack.Screen name="CatalogScreen" component={CatalogScreen}  />
         <Stack.Screen name="MainTabs" component={BottomTabNavigator} options={{ headerShown: false }}/>
+        <Stack.Screen name="ProductDetailsScreen" component={ProductDetailsScreen}  />
         
       </Stack.Navigator>
     </NavigationContainer>
