@@ -247,7 +247,7 @@ const styles = StyleSheet.create({
 
 
   designer: {
-    fontSize: 12,
+    fontSize: 10,
 
     fontWeight: '500',
 
@@ -265,7 +265,7 @@ const styles = StyleSheet.create({
     fontFamily:"serif",
     color: '#211E1B',
 
-    marginBottom: 14,
+    marginBottom: 14, 
   },
 
 
