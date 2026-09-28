@@ -370,7 +370,7 @@ const ProductDetailsScreen = ({ route, navigation }) => {
 
       </ScrollView>
 
-        <ProductBottomAction price={product?.price}/>
+        <ProductBottomAction onAddToBag = {()=>{navigation.navigate('OrderSummary')}} price={product?.price}/>
 
     </SafeAreaView>
   );

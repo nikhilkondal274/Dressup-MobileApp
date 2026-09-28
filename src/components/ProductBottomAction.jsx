@@ -40,7 +40,7 @@ const ProductBottomAction = ({
         <Heart
           width={30}
           height={30}
-          color ="#C88618"
+          
         />
       </TouchableOpacity>
 
