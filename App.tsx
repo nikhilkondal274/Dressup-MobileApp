@@ -12,6 +12,7 @@ import BottomTabNavigator from './src/navigations/BottomTabNavigator';
 import CatalogScreen from './src/screens/CatalogScreen';
 import ProductDetailsScreen from'./src/screens/ProductDetailsScreen';
 import OrderSummary from'./src/screens/OrderSummary';
+import AddFamilyMemberScreen from './src/screens/AddFamilyMemberScreen'
 
 
 import React from 'react' 
@@ -35,6 +36,7 @@ const App = () => {
         <Stack.Screen name="MainTabs" component={BottomTabNavigator} options={{ headerShown: false }}/>
         <Stack.Screen name="ProductDetailsScreen" component={ProductDetailsScreen}  />
         <Stack.Screen name="OrderSummary" component={OrderSummary}  />
+        <Stack.Screen name="AddFamilyMemberScreen" component={AddFamilyMemberScreen} options={{  headerShown: false,}}/>
         
       </Stack.Navigator>
     </NavigationContainer>
