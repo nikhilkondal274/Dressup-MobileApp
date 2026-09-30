@@ -37,98 +37,147 @@ const OrderSumHeader = ({
       </View>
 
 
-      {/* PROGRESS SECTION */}
-      <View style={styles.stepsContainer}>
+        {/* PROGRESS SECTION */}
 
-        {/* CIRCLES + LINES */}
-        <View style={styles.progressRow}>
 
-          {/* STEP 1 */}
-          <View style={[
+    <View style={styles.stepsContainer}>
+
+    <View style={styles.progressRow}>
+
+    {/* STEP 1 */}
+    <View style={styles.stepItem}>
+
+      <View style={styles.circleSlot}>
+        <View
+          style={[
             styles.stepCircle,
-            currentStep >= 1 && styles.completedCircle,
-          ]}>
-            <Tickk style={styles.check}/>
-          </View>
+            currentStep > 1 && styles.completedCircle,
+            currentStep === 1 && styles.activeCircle,
+          ]}
+        >
+          {currentStep > 1 ? (
+            <Tickk width={18} height={18} />
+          ) : (
+            <Text
+              style={[
+                styles.stepNumber,
+                currentStep === 1 && styles.activeNumber,
+              ]}
+            >
+              1
+            </Text>
+          )}
+        </View>
+      </View>
+
+      <Text
+        numberOfLines={1}
+        style={[
+          styles.stepLabel,
+          currentStep >= 1 && styles.completedLabel,
+          currentStep === 1 && styles.activeLabel,
+        ]}
+      >
+        Address
+      </Text>
+
+    </View>
 
 
-          {/* LINE 1 */}
-          <View style={[
-            styles.line,
-            currentStep >= 2 && styles.activeLine,
-          ]} />
+    {/* LINE 1 */}
+    <View
+      style={[
+        styles.connector,
+        currentStep >= 2 && styles.activeLine,
+      ]}
+    />
 
 
-          {/* STEP 2 */}
-          <View style={[
+    {/* STEP 2 */}
+    <View style={styles.stepItem}>
+
+      <View style={styles.circleSlot}>
+        <View
+          style={[
             styles.stepCircle,
+            currentStep > 2 && styles.completedCircle,
             currentStep === 2 && styles.activeCircle,
-          ]}>
-            <Text style={[
-              styles.stepNumber,
-              currentStep === 2 && styles.activeNumber,
-            ]}>
+          ]}
+        >
+          {currentStep > 2 ? (
+            <Tickk width={18} height={18} />
+          ) : (
+            <Text
+              style={[
+                styles.stepNumber,
+                currentStep === 2 && styles.activeNumber,
+              ]}
+            >
               2
             </Text>
-          </View>
+          )}
+        </View>
+      </View>
+
+      <Text
+        numberOfLines={1}
+        style={[
+          styles.stepLabel,
+          currentStep >= 2 && styles.completedLabel,
+          currentStep === 2 && styles.activeLabel,
+        ]}
+      >
+        Order Summary
+      </Text>
+
+    </View>
 
 
-          {/* LINE 2 */}
-          <View style={[
-            styles.line,
-            currentStep >= 3 && styles.activeLine,
-          ]} />
+    {/* LINE 2 */}
+    <View
+      style={[
+        styles.connector,
+        currentStep >= 3 && styles.activeLine,
+      ]}
+    />
 
 
-          {/* STEP 3 */}
-          <View style={[
+    {/* STEP 3 */}
+    <View style={styles.stepItem}>
+
+      <View style={styles.circleSlot}>
+        <View
+          style={[
             styles.stepCircle,
             currentStep === 3 && styles.activeCircle,
-          ]}>
-            <Text style={[
+          ]}
+        >
+          <Text
+            style={[
               styles.stepNumber,
               currentStep === 3 && styles.activeNumber,
-            ]}>
-              3
-            </Text>
-          </View>
-
+            ]}
+          >
+            3
+          </Text>
         </View>
+      </View>
 
+      <Text
+        numberOfLines={1}
+        style={[
+          styles.stepLabel,
+          currentStep === 3 && styles.activeLabel,
+        ]}
+      >
+        Payment
+      </Text>
 
-        {/* LABELS */}
-        <View style={styles.labelsRow}>
+    </View>
 
-  <Text
-    style={[
-      styles.label,
-      currentStep >= 1 && styles.completedLabel,
-    ]}
-  >
-    Address
-  </Text>
-
-  <Text
-    style={[
-      styles.label,
-      currentStep === 2 && styles.activeLabel,
-    ]}
-  >
-    Order Summary
-  </Text>
-
-  <Text
-    style={[
-      styles.label,
-      currentStep === 3 && styles.activeLabel,
-    ]}
-  >
-    Payment
-  </Text>
+  </View>
 
 </View>
-
-      </View>
 
     </View>
   );
@@ -193,111 +242,95 @@ const styles = StyleSheet.create({
   // =========================
 
   stepsContainer: {
-    marginTop: 5,
-    paddingHorizontal: 50,
-  },
-
-  progressRow: {
-    flexDirection: 'row',
-    alignItems: 'center',
-  },
-
-
-  // =========================
-  // CIRCLES
-  // =========================
-
-  stepCircle: {
-    width: 30,
-    height: 30,
-
-    borderRadius: 10,
-
-    borderWidth: 1.5,
-    borderColor: '#D2D2D2',
-
-    backgroundColor: '#FFFFFF',
-
-    justifyContent: 'center',
-    alignItems: 'center',
-  },
-
-  completedCircle: {
-    backgroundColor: '#afc3bd94',
-    borderColor: '#064B3B',
-  },
-
-  activeCircle: {
-    width: 48,
-    height: 48,
-    borderRadius: 27,
-    borderWidth:2,
-    backgroundColor: '#064B3B',
-    borderColor: '#208870',
-  },
-
-
-  // =========================
-  // NUMBERS
-  // =========================
-
-  stepNumber: {
-    fontSize: 18,
-    fontWeight: '400',
-    color: '#B7B7B7',
-  },
-
-  activeNumber: {
-    fontSize: 24,
-    color: '#FFFFFF',
-  },
-
-  check: {
-    fontSize: 23,
-    fontWeight: '400',
-    color: '#064B3B',
-  },
-
-
-  // =========================
-  // LINES
-  // =========================
-
-  line: {
-    flex: 1,
-    height: 2,
-    borderRadius: 2,
-    backgroundColor: '#cfcfcf',
-    marginHorizontal: 14,
-  },
-
-  activeLine: {
-    backgroundColor: '#064B3B',
-    height: 3,
-
-  },
-
-
-  // =========================
-  // LABELS
-  // =========================
-
-  labelsRow: {
-  flexDirection: 'row',
-  alignItems: 'center',
-  justifyContent: 'space-between',
-  marginTop: 9,
-
-  // progress section ke bahar thoda extend karega
-  marginHorizontal: -50,
+  marginTop: 5,
+  paddingHorizontal: 25,
 },
 
-label: {
+progressRow: {
+  flexDirection: 'row',
+  alignItems: 'flex-start',
+},
+
+stepItem: {
+  width: 105,
+  alignItems: 'center',
+},
+
+circleSlot: {
+  width: 48,
+  height: 48,
+
+  justifyContent: 'center',
+  alignItems: 'center',
+},
+
+stepCircle: {
+  width: 30,
+  height: 30,
+
+  borderRadius: 10,
+
+  borderWidth: 1.5,
+  borderColor: '#D2D2D2',
+
+  backgroundColor: '#FFFFFF',
+
+  justifyContent: 'center',
+  alignItems: 'center',
+},
+
+completedCircle: {
+  backgroundColor: '#afc3bd94',
+  borderColor: '#064B3B',
+},
+
+activeCircle: {
+  width: 48,
+  height: 48,
+
+  borderRadius: 24,
+
+  borderWidth: 2,
+  borderColor: '#208870',
+
+  backgroundColor: '#064B3B',
+},
+
+stepNumber: {
+  fontSize: 18,
+  fontWeight: '400',
+  color: '#B7B7B7',
+},
+
+activeNumber: {
+  fontSize: 24,
+  color: '#FFFFFF',
+},
+
+connector: {
   flex: 1,
-  textAlign: 'center',
+
+  height: 2,
+
+  backgroundColor: '#CFCFCF',
+
+  marginTop: 23,
+
+  marginHorizontal: -18,
+},
+
+activeLine: {
+  height: 3,
+  backgroundColor: '#064B3B',
+},
+
+stepLabel: {
+  marginTop: 9,
 
   fontSize: 14,
-  lineHeight: 22,
+  lineHeight: 20,
+
+  textAlign: 'center',
 
   color: '#B7B7B7',
 },
