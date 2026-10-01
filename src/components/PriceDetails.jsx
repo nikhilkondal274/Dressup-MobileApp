@@ -5,6 +5,7 @@ import {
   StyleSheet,
   TouchableOpacity,
 } from 'react-native';
+import DArrow from '../assets/Icons/DArrow.svg'
 
 
 const PriceDetails = ({
@@ -56,9 +57,7 @@ const PriceDetails = ({
               Total Amount
             </Text>
 
-            <Text style={styles.arrow}>
-             ⌄
-            </Text>
+            <DArrow width={14} height={14}/>
 
           </View>
 
@@ -154,9 +153,7 @@ const PriceDetails = ({
                   style={styles.arrowButton}
                 >
 
-                  <Text style={styles.arrow}>
-                    ⌃
-                  </Text>
+                  <DArrow width={14} height={14} style={{ transform: [{ rotate: '180deg' }],}} />
 
                 </TouchableOpacity>
 
@@ -287,7 +284,7 @@ const styles = StyleSheet.create({
   },
 
   totalLabel: {
-    fontSize: 17,
+    fontSize: 15,
     lineHeight: 23,
 
     fontWeight: '700',
@@ -309,12 +306,9 @@ const styles = StyleSheet.create({
 
   collapsedBox: {
     width: '100%',
-    height: 72,
-
+    height: 52,
     borderRadius: 14,
-
     paddingHorizontal: 20,
-
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'space-between',
@@ -323,19 +317,18 @@ const styles = StyleSheet.create({
   collapsedLeft: {
     flexDirection: 'row',
     alignItems: 'center',
+    gap:8,
   },
 
   collapsedTitle: {
-    fontSize: 18,
+    fontSize: 15,
     fontWeight: '500',
-
     color: '#064BFF',
   },
 
   collapsedPrice: {
-    fontSize: 20,
+    fontSize: 15,
     fontWeight: '700',
-
     color: '#064BFF',
   },
 
@@ -345,14 +338,10 @@ const styles = StyleSheet.create({
   arrowButton: {
     justifyContent: 'center',
     alignItems: 'center',
+    marginLeft:8,
+    
   },
 
-  arrow: {
-    fontSize: 24,
-
-    color: '#064BFF',
-
-    marginLeft: 16,
-  },
+  
 
 });

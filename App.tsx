@@ -14,6 +14,8 @@ import ProductDetailsScreen from'./src/screens/ProductDetailsScreen';
 import OrderSummary from'./src/screens/OrderSummary';
 import AddFamilyMemberScreen from './src/screens/AddFamilyMemberScreen';
 import PaymentScreen from './src/screens/PaymentScreen';
+import OrderSuccessScreen from './src/screens/OrderSuccessScreen';
+
 
 
 
@@ -40,6 +42,8 @@ const App = () => {
         <Stack.Screen name="OrderSummary" component={OrderSummary}  />
         <Stack.Screen name="AddFamilyMemberScreen" component={AddFamilyMemberScreen} options={{  headerShown: false,}}/>
         <Stack.Screen name="PaymentScreen" component={PaymentScreen} options={{  headerShown: false,}}/>
+        <Stack.Screen name="OrderSuccessScreen" component={OrderSuccessScreen} options={{  headerShown: false,}}/>
+
 
         
       </Stack.Navigator>

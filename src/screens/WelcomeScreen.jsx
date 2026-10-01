@@ -8,11 +8,12 @@ import {
 } from 'react-native';
 
 import Logo from '../assets/Images/Logo.svg';
-import Arrow from '../assets/Icons/RArrow.svg';
 import ContiGoogle from '../assets/Icons/ContiGoogle.svg';
 import ContinueApple from '../assets/Icons/ContinueApple.svg';
 import ContinuePhone from '../assets/Icons/ContinuePhone.svg';
 import { useNavigation } from '@react-navigation/native';
+import Arrow11 from '../assets/Icons/Arrow11.svg';
+
 
 
 
@@ -89,7 +90,12 @@ const WelcomeScreen = () => {
             </Text>
           </View>
 
-          <Arrow width={18} height={18} />
+          
+          
+          <Arrow11 width={12} height={12} />
+
+          
+          
 
         </TouchableOpacity>
 
@@ -107,7 +113,7 @@ const WelcomeScreen = () => {
 
           </View>
 
-          <Arrow width={18} height={18} />
+          <Arrow11 width={12} height={12} />
 
         </TouchableOpacity>
 
@@ -125,7 +131,7 @@ const WelcomeScreen = () => {
 
           </View>
 
-          <Arrow width={18} height={18} />
+          <Arrow11 width={12} height={12} />
 
         </TouchableOpacity>
 
