@@ -6,7 +6,6 @@ import DailyDrops from '../components/DailyDrops';
 import CoupleTwinning from '../components/CoupleTwinning';
 import DailyDropsGrid from '../components/DailyDropsGrid';
 import { SafeAreaView } from 'react-native-safe-area-context';
-import { useNavigation } from '@react-navigation/native';
 
 
 
@@ -76,6 +75,7 @@ const gridProducts = [
 
 
 const HomeScreen = ({navigation}) => {
+  
 
 
   return (
@@ -97,7 +97,7 @@ const HomeScreen = ({navigation}) => {
       navigation.navigate('Notifications')
     }
     onProfilePress={() =>
-      navigation.navigate('Profile')
+      navigation.navigate('Account')
     } />
 
   <AiMeasureBanner />

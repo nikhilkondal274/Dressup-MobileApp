@@ -246,7 +246,7 @@ benefitItem: {
   flexDirection: 'row',
   alignItems: 'center',
 
-  paddingHorizontal: 7,
+  paddingHorizontal: 4,
 },
 
 smallIcon: {

@@ -8,10 +8,14 @@ import {
 
 import ProfileAccountCard from '../components/ProfileAccountCard';
 import ActiveOrders from '../components/ActiveOrders';
+import ProfileMenu from '../components/ProfileMenu';
+import AlterationRequests from '../components/AlterationRequests';
 
 
 
-const ProfileScreen = () => {
+
+
+const ProfileScreen = ({ navigation }) => {
   return (
     <View style={styles.container}>
 
@@ -33,6 +37,8 @@ const ProfileScreen = () => {
 
       <ActiveOrders />
 
+      <ProfileMenu navigation={navigation} />
+      <AlterationRequests />
 
       </ScrollView>
 

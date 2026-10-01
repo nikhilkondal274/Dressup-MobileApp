@@ -67,7 +67,7 @@ const navigation = useNavigation();
     oldPrice="₹1,95,000"
     price="₹1,85,000"
     onContinue={() => {
-      navigation.navigate('Payment');
+      navigation.navigate('PaymentScreen');
     }}
   />
 
