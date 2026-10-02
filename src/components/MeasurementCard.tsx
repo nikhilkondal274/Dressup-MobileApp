@@ -7,7 +7,7 @@ import {
   
 
 import Scantag from '../assets/Icons/Scantag.svg';
-import Top from '../assets/Icons/Top.svg';
+import Top from '../assets/Icons/top.svg';
 import Tick from '../assets/Icons/Tick.svg';
 import More from '../assets/Icons/More.svg';
 
@@ -69,10 +69,10 @@ const MeasurementCard = () => {
         <View style={styles.benefitItem}>
           <LinearGradient
     colors={[
-      'rgba(255,255,255,0.85)',
-      'rgba(255,255,255,0.55)',
-      'rgba(255,255,255,0.15)',
-      'rgba(255,255,255,0.00)',
+      'rgba(255,255,255,0.4)',
+      'rgba(255,255,255,0.1)',
+      'rgba(255,255,255,0.0)',
+      'rgba(255,255,255,0.0)',
     ]}
     locations={[0, 0.4, 0.75, 1]}
     start={{ x: 0, y: 0.5 }}
@@ -92,10 +92,10 @@ const MeasurementCard = () => {
         <View style={styles.benefitItem}>
           <LinearGradient
     colors={[
-      'rgba(255,255,255,0.85)',
-      'rgba(255,255,255,0.55)',
-      'rgba(255,255,255,0.15)',
-      'rgba(255,255,255,0.00)',
+      'rgba(255,255,255,0.4)',
+      'rgba(255,255,255,0.1)',
+      'rgba(255,255,255,0.0)',
+      'rgba(255,255,255,0.0)',
     ]}
     locations={[0, 0.4, 0.75, 1]}
     start={{ x: 0, y: 0.5 }}
@@ -118,10 +118,10 @@ const MeasurementCard = () => {
         <View style={styles.benefitItem}>
           <LinearGradient
     colors={[
-      'rgba(255,255,255,0.85)',
-      'rgba(255,255,255,0.55)',
-      'rgba(255,255,255,0.15)',
-      'rgba(255,255,255,0.00)',
+      'rgba(255,255,255,0.4)',
+      'rgba(255,255,255,0.1)',
+      'rgba(255,255,255,0.0)',
+      'rgba(255,255,255,0.0)',
     ]}
     locations={[0, 0.4, 0.75, 1]}
     start={{ x: 0, y: 0.5 }}
@@ -151,116 +151,81 @@ export default MeasurementCard;
 const styles = {
 
   cardWrapper: {
-    width: 215,
-    height: 280,
-
+    width: 205,
+    height: 235,
     borderRadius: 20,
     overflow: 'hidden',
-
     borderWidth: 1,
-    borderColor: 'rgba(255, 255, 255, 0.32)',
-
-    padding: 20,
-
-    backgroundColor: 'rgba(238, 238, 238, 0.55)',
-
-   
+    borderColor: 'rgba(217, 154, 67, 0.4)',
+    padding: 16,
+    backgroundColor: 'rgba(255, 255, 255, 0.35)',
   },
 
   
 
   scanIcon: {
-    width: 52,
-    height: 52,
-
-    borderRadius: 26,
-
+    width: 44,
+    height: 44,
+    borderRadius: 22,
     backgroundColor: '#07583B',
-
     alignItems: 'center',
     justifyContent: 'center',
   },
-
   scanSymbol: {
     color: '#FFFFFF',
-    fontSize: 25,
+    fontSize: 20,
   },
-
   aiTitle: {
-    marginTop: 12,
-
-    fontSize: 12,
-    fontWeight: '600',
-
-    color: '#242424',
-
+    marginTop: 10,
+    fontSize: 11,
+    fontFamily: 'Manrope-SemiBold',
+    color: '#171717',
   },
-
   degree: {
-    fontSize: 12,
-    fontWeight: '600',
-
-    color: '#242424',
-
+    fontSize: 11,
+    fontFamily: 'Manrope-SemiBold',
+    color: '#171717',
     marginTop: 2,
-
     zIndex: 2,
   },
 
   bodyArea: {
     position: 'absolute',
-
-    right: 15,
+    right: 10,
     top: 15,
-
-    width: 80,
-    height: 110,
-
+    width: 70,
+    height: 90,
     alignItems: 'center',
     justifyContent: 'center',
-
     zIndex: 2,
   },
-
   bodyIcon: {
     fontSize: 65,
-
     color: 'rgba(80,120,140,0.30)',
   },
-
   benefits: {
-    marginTop: 15,
-
-    gap: 8,
-
+    marginTop: 10,
+    gap: 6,
     zIndex: 2,
   },
 
 benefitItem: {
-  width: 175,
-  height: 38,
-
-  borderRadius: 20,
+  width: 170,
+  height: 32,
+  borderRadius: 16,
   overflow: 'hidden',
-
   flexDirection: 'row',
   alignItems: 'center',
-
   paddingHorizontal: 4,
 },
-
 smallIcon: {
-  width: 30,
-  height: 30,
-  borderRadius: 15,
-
+  width: 24,
+  height: 24,
+  borderRadius: 12,
   backgroundColor: '#FFFFFF',
-
   alignItems: 'center',
   justifyContent: 'center',
-
   marginRight: 8,
-
   elevation: 3,
 
   shadowColor: '#000',
@@ -273,11 +238,9 @@ smallIcon: {
 },
 
   benefitText: {
-    fontSize: 11,
-
-    color: '#333',
-
-    fontWeight: '500',
+    fontSize: 12,
+    color: '#171717',
+    fontFamily: 'Manrope-Medium',
   },
 
 };

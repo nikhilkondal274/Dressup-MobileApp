@@ -173,17 +173,14 @@ export default WelcomeScreen;
 
 
 const styles = StyleSheet.create({
-
   container: {
     flex: 1,
-    backgroundColor: '#2c2924',
+    backgroundColor: '#FBF8F1', // Adjusted to match the light theme
   },
 
-
   /* ---------------- HERO ---------------- */
-
   heroSection: {
-    height: '54%',
+    height: '56%',
     position: 'relative',
     overflow: 'hidden',
   },
@@ -197,95 +194,80 @@ const styles = StyleSheet.create({
 
   logo: {
     position: 'absolute',
-    top: 35,
+    top: 50,
     left: 28,
   },
 
   skipButton: {
     position: 'absolute',
-    top: 35,
+    top: 50,
     right: 28,
     padding: 5,
   },
 
   skipText: {
-    fontSize: 16,
-    color: '#faf1f1',
-    fontFamily: 'serif',
+    fontSize: 18,
+    color: '#171717',
+    fontFamily: 'CormorantGaramond-Medium',
   },
 
   heroTitle: {
     position: 'absolute',
-    left: 30,
-    top: 135,
-
-    fontSize: 38,
-    lineHeight: 45,
-
+    left: 28,
+    top: 170,
+    fontSize: 48,
+    lineHeight: 54,
     color: '#171717',
-    fontFamily: 'serif',
+    fontFamily: 'CormorantGaramond-Medium',
   },
 
-
   /* ---------------- BOTTOM CARD ---------------- */
-
   bottomCard: {
     position: 'absolute',
     left: 0,
     right: 0,
     bottom: 0,
 
-    minHeight: '51%',
+    minHeight: '48%',
 
     backgroundColor: '#FFFFFF',
 
-    borderTopLeftRadius: 30,
-    borderTopRightRadius: 30,
+    borderTopLeftRadius: 32,
+    borderTopRightRadius: 32,
 
-    paddingHorizontal: 22,
-    paddingTop: 28,
-    paddingBottom: 20,
+    paddingHorizontal: 24,
+    paddingTop: 32,
+    paddingBottom: 24,
   },
 
   title: {
-    fontSize: 26,
+    fontSize: 32,
     color: '#171717',
-
-    fontFamily: 'serif',
-
+    fontFamily: 'CormorantGaramond-Medium',
     textAlign: 'center',
   },
 
   subtitle: {
-    marginTop: 6,
-    marginBottom: 26,
-
+    marginTop: 8,
+    marginBottom: 32,
     textAlign: 'center',
-
-    fontSize: 13,
-    color: '#777',
+    fontSize: 14,
+    color: '#555555',
+    fontFamily: 'Manrope-Regular',
   },
 
-
   /* ---------------- BUTTON ---------------- */
-
   loginButton: {
     width: '100%',
-    height: 52,
-
-    borderRadius: 27,
-
+    height: 56,
+    borderRadius: 28,
     borderWidth: 1,
-    borderColor: '#DDDDDD',
-
+    borderColor: '#E5E7EB',
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'space-between',
-
-    paddingHorizontal: 18,
-
-    marginBottom: 12,
-
+    paddingHorizontal: 20,
+    marginBottom: 16,
     backgroundColor: '#FFFFFF',
   },
 
@@ -295,78 +277,65 @@ const styles = StyleSheet.create({
   },
 
   socialIcon: {
-    width: 20,
-    height: 20,
+    width: 22,
+    height: 22,
     resizeMode: 'contain',
-
-    marginRight: 14,
+    marginRight: 16,
   },
 
   phoneIcon: {
     width: 20,
     fontSize: 18,
     color: '#000',
-
     marginRight: 14,
   },
 
   buttonText: {
-    fontSize: 14,
-    fontWeight: '500',
-
-    color: '#555',
+    fontSize: 15,
+    fontFamily: 'Manrope-SemiBold',
+    color: '#0D583A',
   },
 
-
   /* ---------------- OR ---------------- */
-
   orContainer: {
     flexDirection: 'row',
     alignItems: 'center',
-
-    marginTop: 8,
-    marginHorizontal: 25,
+    marginTop: 12,
+    marginBottom: 12,
+    marginHorizontal: 30,
   },
 
   line: {
     flex: 1,
     height: 1,
-
-    backgroundColor: '#DDDDDD',
+    backgroundColor: '#E5E7EB',
   },
 
   orText: {
-    marginHorizontal: 12,
-
-    fontSize: 12,
-    color: '#222',
-
-    fontFamily: 'serif',
+    marginHorizontal: 14,
+    fontSize: 14,
+    color: '#171717',
+    fontFamily: 'CormorantGaramond-SemiBold',
   },
 
-
   /* ---------------- LOGIN ---------------- */
-
   loginContainer: {
     flexDirection: 'row',
     justifyContent: 'center',
     alignItems: 'center',
-
-    marginTop: 20,
+    marginTop: 16,
   },
 
   accountText: {
-    fontSize: 12,
-    color: '#555',
+    fontSize: 14,
+    color: '#555555',
+    fontFamily: 'Manrope-Regular',
   },
 
   loginText: {
-    fontSize: 12,
-
-    color: '#D9912B',
-    fontWeight: '600',
-
-    marginLeft: 4,
+    fontSize: 14,
+    color: '#D99A43',
+    fontFamily: 'Manrope-SemiBold',
+    marginLeft: 6,
   },
-
 });

@@ -11,73 +11,52 @@ import { useNavigation } from '@react-navigation/native';
 import MeasurementCard from '../components/MeasurementCard';
 import RArrow from '../assets/Icons/RArrow.svg';
  
-
 const OnboardingScreen2 = () => {
-
-  const navigation = useNavigation();
-
+  const navigation = useNavigation<any>();
 
   return (
-    <SafeAreaView  style={styles.container}>
-
-
+    <SafeAreaView style={styles.container}>
       <View>
-
         <Image
-        source={require('../assets/Images/secondModel.png')}
-        style={styles.modelImage}
+          source={require('../assets/Images/secondModel.png')}
+          style={styles.modelImage}
+        />
         
-      />
-      
+        <View style={styles.header}>
+          <Logo width={110} height={60}/>
+          <TouchableOpacity onPress={() => navigation.navigate('WelcomeScreen')}>
+            <Text style={styles.skip}>Skip</Text>
+          </TouchableOpacity>
+        </View>
 
-      <View style={styles.header}>
+        <View style={{paddingHorizontal: 24, zIndex: 2}}>
+          <Text style={styles.heading}>
+            Your Perfect Fit,{'\n'}Simplified
+          </Text>
+          
+          <Text style={styles.description}>
+            Smart measurement help{'\n'} 
+            you discover outfits{'\n'}
+            designed to fit and feel{'\n'}
+            better
+          </Text>
 
-        <Logo width={110} height={60}/>
-
-        <TouchableOpacity>
-          <Text style={styles.skip}>Skip</Text>
-        </TouchableOpacity>
+          <View style={styles.categories}>
+            <MeasurementCard />
+          </View>
+        </View>
       </View>
 
-      <View style={{paddingHorizontal: 24, zIndex: 2,}}>
-
-      
-      <Text style={styles.heading}>
-        Your Perfect Fit, Simplified
-      </Text>
-
-      
-      <Text style={styles.description}>
-        Smart measurement help{'\n'} 
-        you discover outfits {'\n'}
-        designed to fit and feel {'\n'}
-        better
-      </Text>
-
-     
-      <View style={styles.categories}>
-        <MeasurementCard />
-      </View>
-
-      </View>
-      </View>
-
-      
-      
-
-     
       <View style={styles.pagination}>
         <View style={styles.dot} />
         <View style={styles.activeDot} />
         <View style={styles.dot} />
       </View>
 
-      
       <TouchableOpacity onPress={() => navigation.navigate('OnboardingScreen3')} style={styles.nextButton}>
         <Text style={styles.nextText}>Next</Text>
         <RArrow width={15} height={15} style={styles.arrow}/>
       </TouchableOpacity>
-
     </SafeAreaView >
   );
 };
@@ -85,144 +64,83 @@ const OnboardingScreen2 = () => {
 export default OnboardingScreen2;
 
 const styles = StyleSheet.create({
-
   container: {
     flex: 1,
-    backgroundColor: '#FFFDF9',
+    backgroundColor: '#FBF8F1',
     paddingTop: 20,
   },
-
   header: {
     flexDirection: 'row',
     justifyContent: 'space-between',
     paddingHorizontal: 24,
+    alignItems: 'center',
+    marginTop: 10,
   },
-
-
   skip: {
     fontSize: 16,
     color: '#222',
   },
-
   heading: {
     fontSize: 42,
     color: '#171717',
     fontFamily: 'serif',
-    marginTop: 12,
+    marginTop: 20,
   },
-
   description: {
-    top:'20',
-    fontSize: 15,
-  lineHeight: 22,
-  fontWeight: '300',
-  color: '#292929',
-  letterSpacing: 0,
+    fontSize: 16,
+    lineHeight: 24,
+    fontWeight: '300',
+    color: '#444',
+    marginTop: 16,
   },
-  
-
   categories: {
-    marginTop: 40,
+    marginTop: 24,
   },
-
-  suitcategory:{
-    borderTopColor: '#D99A43',
-    color: '#222',
-    borderTopWidth: 1,
-    fontSize: 12,
-    paddingVertical: 5,
-    width:'35',
-  },
-  lehngacategory:{
-    borderTopColor: '#D99A43',
-    color: '#222',
-    borderTopWidth: 1,
-    fontSize: 12,
-    paddingVertical: 5,
-    width:'56',
-  },
-
-  plazocategory:{
-    borderTopColor: '#D99A43',
-    color: '#222',
-    borderTopWidth: 1,
-    fontSize: 12,
-    paddingVertical: 5,
-    width:'68',
-  },
-
-  indocategory:{
-    borderTopColor: '#D99A43',
-    color: '#222',
-    borderTopWidth: 1,
-    fontSize: 12,
-    paddingVertical: 5,
-    width:'85',
-  },
-  
-
-  category: {
-    fontSize: 12,
-    letterSpacing: 1,
-    color: '#222',
-    paddingVertical: 5,
-    zIndex: 10,
-    
-  },
-
   modelImage: {
     position: 'absolute',
     width: '100%',
-    height: 590,
-    
+    height: 600,
   },
-
   pagination: {
     position: 'absolute',
-    bottom: 100,
+    bottom: 110,
     alignSelf: 'center',
     flexDirection: 'row',
-    gap: 5,
+    alignItems: 'center',
+    gap: 8,
   },
-
   activeDot: {
-    width: 22,
-    height: 10,
-    borderRadius: 10,
+    width: 24,
+    height: 8,
+    borderRadius: 4,
     backgroundColor: '#0D583A',
   },
-
   dot: {
-    width: 10,
-    height: 10,
-    borderRadius: 10,
-    backgroundColor: '#D9D9D9',
+    width: 8,
+    height: 8,
+    borderRadius: 4,
+    backgroundColor: '#D1D5DB',
   },
-
   nextButton: {
     position: 'absolute',
     bottom: 30,
-    left: 18,
-    right: 18,
-    height: 55,
-    borderRadius: 10,
+    left: 24,
+    right: 24,
+    height: 56,
+    borderRadius: 12,
     backgroundColor: '#0D583A',
-
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'center',
   },
-
   nextText: {
     color: '#FFFFFF',
-    fontSize: 17,
+    fontSize: 16,
     fontFamily: 'serif',
   },
-
   arrow: {
     position: 'absolute',
-    right: 25,
+    right: 24,
     color: '#FFFFFF',
   },
-
 });

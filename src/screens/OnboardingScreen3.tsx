@@ -10,78 +10,60 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { useNavigation } from '@react-navigation/native';
 import RArrow from '../assets/Icons/RArrow.svg';
 
-
 const OnboardingScreen3 = () => {
-
-  const navigation = useNavigation();
-
+  const navigation = useNavigation<any>();
 
   return (
-    <SafeAreaView  style={styles.container}>
-
-
+    <SafeAreaView style={styles.container}>
       <View>
-
         <Image
-        source={require('../assets/Images/ThirdScreen.png')}
-        style={styles.modelImage}
+          source={require('../assets/Images/ThirdScreen.png')}
+          style={styles.modelImage}
+        />
         
-      />
-      
+        <View style={styles.header}>
+          <Logo width={110} height={60}/>
+          <TouchableOpacity onPress={() => navigation.navigate('WelcomeScreen')}>
+            <Text style={styles.skip}>Skip</Text>
+          </TouchableOpacity>
+        </View>
 
-      <View style={styles.header}>
+        <View style={{paddingHorizontal: 24, zIndex: 2}}>
+          <Text style={styles.heading}>
+            Your Wardrobe,{'\n'}Reimagined
+          </Text>
+          
+          <Text style={styles.description}>
+            Explore timeless suits, lehengas{'\n'}
+            and contemporary looks curated{'\n'}
+            for every occasion.
+          </Text>
 
-        <Logo width={110} height={60}/>
-
-        <TouchableOpacity>
-          <Text style={styles.skip}>Skip</Text>
-        </TouchableOpacity>
+          <View style={styles.categories}>
+            <View style={[styles.separator, { width: 40 }]} />
+            <Text style={styles.category}>TRADITIONAL</Text>
+            <Text style={styles.category}>MODERN</Text>
+            
+            <View style={[styles.separator, { width: 80 }]} />
+            <Text style={styles.category}>LUXURY</Text>
+            
+            <View style={[styles.separator, { width: 100 }]} />
+            <Text style={styles.category}>EVERYDAY</Text>
+            <Text style={styles.category}>FOR EVERY YOU</Text>
+          </View>
+        </View>
       </View>
 
-      <View style={{paddingHorizontal: 24, zIndex: 2,}}>
-
-      
-      <Text style={styles.heading}>
-        Discover{'\n'}Your Style
-      </Text>
-
-      
-      <Text style={styles.description}>
-        Explore timeless suits, lehengas{'\n'}
-        and contemporary looks curated{'\n'}
-        for every occasion.
-      </Text>
-
-     
-      <View style={styles.categories}>
-
-        <Text style={styles.suitcategory}>TRADITIONAL</Text>
-        <Text style={styles.lehngacategory}>MODERN</Text>
-        <Text style={styles.plazocategory}>LUXURY</Text>
-        <Text style={styles.indocategory}>EVERYDAY</Text>
-        <Text style={styles.category}>FOR EVERY YOU</Text>
-        
-      </View>
-
-      </View>
-      </View>
-
-      
-      
-
-     
       <View style={styles.pagination}>
         <View style={styles.dot} />
         <View style={styles.dot} />
         <View style={styles.activeDot} />
       </View>
 
-      
       <TouchableOpacity onPress={() => navigation.navigate('WelcomeScreen')} style={styles.nextButton}>
-        <Text style={styles.nextText}>Next</Text>
+        <Text style={styles.nextText}>Start Exploring</Text>
         <RArrow width={15} height={15} style={styles.arrow}/>
       </TouchableOpacity>
-
     </SafeAreaView >
   );
 };
@@ -89,144 +71,97 @@ const OnboardingScreen3 = () => {
 export default OnboardingScreen3;
 
 const styles = StyleSheet.create({
-
   container: {
     flex: 1,
-    backgroundColor: '#FFFDF9',
+    backgroundColor: '#FBF8F1',
     paddingTop: 20,
   },
-
   header: {
     flexDirection: 'row',
     justifyContent: 'space-between',
     paddingHorizontal: 24,
+    alignItems: 'center',
+    marginTop: 10,
   },
-
-
   skip: {
     fontSize: 16,
     color: '#222',
   },
-
   heading: {
     fontSize: 42,
     color: '#171717',
     fontFamily: 'serif',
-    marginTop: 20,
+    marginTop: 30,
   },
-
   description: {
-    fontSize: 14,
-    lineHeight: 22,
+    fontSize: 16,
+    lineHeight: 24,
     color: '#444',
     marginTop: 16,
   },
-
   categories: {
-    marginTop: 60,
+    marginTop: 40,
     zIndex: 10,
     alignSelf: 'flex-start',
   },
-
-  suitcategory:{
-    borderTopColor: '#D99A43',
-    color: '#222',
-    borderTopWidth: 1,
-    fontSize: 12,
-    paddingVertical: 5,
-    width:'70',
+  separator: {
+    height: 1,
+    backgroundColor: '#D99A43',
+    marginVertical: 8,
   },
-  lehngacategory:{
-    borderTopColor: '#D99A43',
-    color: '#222',
-    borderTopWidth: 1,
-    fontSize: 12,
-    paddingVertical: 5,
-    width:'56',
-  },
-
-  plazocategory:{
-    borderTopColor: '#D99A43',
-    color: '#222',
-    borderTopWidth: 1,
-    fontSize: 12,
-    paddingVertical: 5,
-    width:'68',
-  },
-
-  indocategory:{
-    borderTopColor: '#D99A43',
-    color: '#222',
-    borderTopWidth: 1,
-    fontSize: 12,
-    paddingVertical: 5,
-    width:'85',
-  },
-  
-
   category: {
-    fontSize: 12,
-    letterSpacing: 1,
+    fontSize: 13,
+    letterSpacing: 1.2,
     color: '#222',
-    paddingVertical: 5,
+    paddingVertical: 4,
     zIndex: 10,
-    
+    fontWeight: '500',
   },
-
   modelImage: {
     position: 'absolute',
     width: '100%',
-    height: 590,
-    
+    height: 600,
   },
-
   pagination: {
     position: 'absolute',
-    bottom: 100,
+    bottom: 110,
     alignSelf: 'center',
     flexDirection: 'row',
-    gap: 5,
+    alignItems: 'center',
+    gap: 8,
   },
-
   activeDot: {
-    width: 22,
-    height: 10,
-    borderRadius: 10,
+    width: 24,
+    height: 8,
+    borderRadius: 4,
     backgroundColor: '#0D583A',
   },
-
   dot: {
-    width: 10,
-    height: 10,
-    borderRadius: 10,
-    backgroundColor: '#D9D9D9',
+    width: 8,
+    height: 8,
+    borderRadius: 4,
+    backgroundColor: '#D1D5DB',
   },
-
   nextButton: {
     position: 'absolute',
     bottom: 30,
-    left: 18,
-    right: 18,
-    height: 55,
-    borderRadius: 10,
+    left: 24,
+    right: 24,
+    height: 56,
+    borderRadius: 12,
     backgroundColor: '#0D583A',
-
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'center',
   },
-
   nextText: {
     color: '#FFFFFF',
-    fontSize: 17,
+    fontSize: 16,
     fontFamily: 'serif',
   },
-
   arrow: {
     position: 'absolute',
-    right: 25,
+    right: 24,
     color: '#FFFFFF',
-    fontSize: 24,
   },
-
 });

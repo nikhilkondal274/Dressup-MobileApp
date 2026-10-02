@@ -1,18 +1,16 @@
-import {  View } from 'react-native'
+import { StyleSheet, View } from 'react-native';
 import Logo from '../assets/Images/Logo.svg';
 import { useEffect } from 'react';
+import { COLORS } from '../constants/theme';
 
+const SplashScreen = ({ navigation }: any) => {
 
-
-const SplashScreen = ({navigation}) => {
-
-  useEffect(()=>{
-    setTimeout(()=>{
+  useEffect(() => {
+    const timer = setTimeout(() => {
       navigation.replace('OnboardingScreen');
-
     }, 2000);
-  })
-
+    return () => clearTimeout(timer); // Added cleanup for best practice
+  }, [navigation]);
 
   return (
     <View style={styles.container}>
@@ -21,54 +19,45 @@ const SplashScreen = ({navigation}) => {
       <View style={styles.topShape} />
 
       {/* Center Logo */}
-      <Logo width={120} height={60} />
+      <Logo width={180} height={90} />
 
       {/* Bottom Right Shape */}
       <View style={styles.bottomShape} />
 
     </View>
-  )
-}
+  );
+};
 
 export default SplashScreen;
 
-
-const styles = {
-
+const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#FFF9F0',
+    backgroundColor: '#FBF8F1', // Matched Figma background
     justifyContent: 'center',
     alignItems: 'center',
     overflow: 'hidden',
   },
-
-  logo: {
-    width: 150,
-    height: 80,
-    zIndex: 2,
-  },
-
   topShape: {
     position: 'absolute',
-    width: 180,
-    height: 230,
-    backgroundColor: '#FAEED5',
-    borderRadius: 100,
-    top: -40,
-    left: -90,
-    transform: [{rotate: '-20deg'}],
+    top: -100,
+    left: -80,
+    width: 280,
+    height: 350,
+    backgroundColor: '#F0E5D1', // Matched Figma blob color
+    borderBottomRightRadius: 200,
+    borderBottomLeftRadius: 100,
+    borderTopRightRadius: 100,
   },
-
   bottomShape: {
     position: 'absolute',
-    width: 200,
-    height: 250,
-    backgroundColor: '#FAEED5',
-    borderRadius: 120,
-    bottom: -60,
-    right: -110,
-    transform: [{rotate: '20deg'}],
+    bottom: -100,
+    right: -120,
+    width: 350,
+    height: 400,
+    backgroundColor: '#F0E5D1',
+    borderTopLeftRadius: 250,
+    borderTopRightRadius: 100,
+    borderBottomLeftRadius: 100,
   },
-  
-}
+});

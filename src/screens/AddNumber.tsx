@@ -160,17 +160,15 @@ const styles = StyleSheet.create({
 
   backButton: {
     position: 'absolute',
-
-    top: 40,
-    left: 22,
-
+    top: 48,
+    left: 20,
+    width: 44,
+    height: 44,
     borderRadius: 12,   
-
+    backgroundColor: 'rgba(255, 255, 255, 0.75)',
     alignItems: 'center',
     justifyContent: 'center',
-
     elevation: 4,
-
     shadowColor: '#000',
     shadowOpacity: 0.10,
     shadowRadius: 5,
@@ -215,24 +213,20 @@ const styles = StyleSheet.create({
   /* Heading */
 
   heading: {
-    fontSize: 25,
-
+    fontSize: 32,
     color: '#171717',
-
-    fontFamily: 'serif',
-    fontWeight: '500',
+    fontFamily: 'CormorantGaramond-SemiBold',
   },
 
 
   /* Description */
 
   description: {
-    marginTop: 5,
-
-    fontSize: 13,
-    lineHeight: 18,
-
-    color: '#6D6D6D',
+    marginTop: 8,
+    fontSize: 14,
+    lineHeight: 22,
+    color: '#555555',
+    fontFamily: 'Manrope-Medium',
   },
 
 
@@ -257,12 +251,9 @@ const styles = StyleSheet.create({
   /* Country */
 
   countryRow: {
-    height: 40,
-
+    height: 48,
     justifyContent: 'center',
-
     paddingHorizontal: 20,
-
     borderBottomWidth: 1,
     borderBottomColor: '#E8C98E',
   },
@@ -278,7 +269,8 @@ const styles = StyleSheet.create({
   },
 
   countryText: {
-    fontSize: 14,
+    fontSize: 15,
+    fontFamily: 'Manrope-Medium',
     color: '#242424',
   },
 
@@ -295,18 +287,16 @@ const styles = StyleSheet.create({
   /* ================= NUMBER ================= */
 
   numberRow: {
-    height: 40,
-
+    height: 48,
     flexDirection: 'row',
     alignItems: 'center',
-
     paddingHorizontal: 20,
   },
 
   countryCode: {
     width: 38,
-
-    fontSize: 14,
+    fontSize: 15,
+    fontFamily: 'Manrope-Medium',
     color: '#333',
   },
 
@@ -321,12 +311,10 @@ const styles = StyleSheet.create({
 
   input: {
     flex: 1,
-
     height: '100%',
-
     paddingVertical: 0,
-
-    fontSize: 14,
+    fontSize: 15,
+    fontFamily: 'Manrope-Medium',
     color: '#222',
   },
 
@@ -335,24 +323,16 @@ const styles = StyleSheet.create({
 
   continueButton: {
     width: '100%',
-    height: 49,
-
-    marginTop: 27,
-
-    borderRadius: 10,
-
-    backgroundColor: '#0D583A',
-
+    height: 52,
+    marginTop: 32,
+    borderRadius: 12,
+    backgroundColor: '#114D32',
     alignItems: 'center',
     justifyContent: 'center',
   },
-
   continueText: {
-    fontSize: 16,
-
+    fontSize: 18,
     color: '#FFFFFF',
-
-    fontFamily: 'serif',
+    fontFamily: 'CormorantGaramond-Medium',
   },
-
 });
