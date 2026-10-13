@@ -13,6 +13,7 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { useNavigation } from '@react-navigation/native';
 import MeasurementCard from '../components/MeasurementCard';
 import RArrow from '../assets/Icons/RArrow.svg';
+import BackArrow from '../assets/Icons/BackArrow.svg';
 
 const { width } = Dimensions.get('window');
 
@@ -116,7 +117,18 @@ const OnboardingScreen = () => {
   return (
     <SafeAreaView style={styles.container}>
       <View style={styles.absoluteHeader}>
-        <Logo width={110} height={60} />
+        <View style={styles.headerLeft}>
+          {currentIndex > 0 && (
+            <TouchableOpacity
+              onPress={goPrev}
+              style={styles.headerBackButton}
+              activeOpacity={0.7}
+            >
+              <BackArrow width={22} height={22} />
+            </TouchableOpacity>
+          )}
+          <Logo width={110} height={60} />
+        </View>
         <TouchableOpacity onPress={() => navigation.navigate('WelcomeScreen')}>
           <Text style={styles.skip}>Skip</Text>
         </TouchableOpacity>
@@ -145,7 +157,16 @@ const OnboardingScreen = () => {
       </View>
 
       <View style={styles.bottomControls}>
-        <TouchableOpacity onPress={goNext} style={styles.nextButtonDynamic}>
+        {currentIndex > 0 && (
+          <TouchableOpacity
+            onPress={goPrev}
+            style={styles.prevButton}
+            activeOpacity={0.8}
+          >
+            <Text style={styles.prevText}>Back</Text>
+          </TouchableOpacity>
+        )}
+        <TouchableOpacity onPress={goNext} style={styles.nextButtonDynamic} activeOpacity={0.8}>
           <Text style={styles.nextText}>
             {currentIndex === slides.length - 1 ? 'Start Exploring' : 'Next'}
           </Text>
@@ -173,6 +194,19 @@ const styles = StyleSheet.create({
     justifyContent: 'space-between',
     alignItems: 'center',
     zIndex: 10,
+  },
+  headerLeft: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 12,
+  },
+  headerBackButton: {
+    width: 38,
+    height: 38,
+    borderRadius: 8,
+    backgroundColor: 'rgba(255, 255, 255, 0.75)',
+    alignItems: 'center',
+    justifyContent: 'center',
   },
   skip: {
     fontSize: 17,
@@ -253,16 +287,19 @@ const styles = StyleSheet.create({
   },
   prevButton: {
     height: 56,
-    width: 80,
+    paddingHorizontal: 22,
     borderRadius: 12,
-    backgroundColor: '#E5E7EB',
+    backgroundColor: '#FFFFFF',
+    borderWidth: 1,
+    borderColor: '#E6D4BE',
     alignItems: 'center',
     justifyContent: 'center',
   },
   prevText: {
-    color: '#4B5563',
-    fontSize: 15,
-    fontFamily: 'Manrope-Medium',
+    color: '#114D32',
+    fontSize: 16,
+    fontFamily: 'Manrope-SemiBold',
+    fontWeight: '600',
   },
   nextButtonDynamic: {
     flex: 1,

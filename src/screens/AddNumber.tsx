@@ -46,7 +46,11 @@ const navigation = useNavigation();
         />
 
         {/* Back Button */}
-        <TouchableOpacity style={styles.backButton}>
+        <TouchableOpacity
+          style={styles.backButton}
+          onPress={() => navigation.goBack()}
+          activeOpacity={0.7}
+        >
           <BackArroe width={42} height={42} />
         </TouchableOpacity>
 

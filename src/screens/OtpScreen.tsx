@@ -14,12 +14,19 @@ import { useEffect, useRef, useState } from 'react';
 import { useNavigation } from '@react-navigation/native';
 
 const OtpScreen = () => {
-  const navigation = useNavigation();
+  const navigation = useNavigation<any>();
 
   const [otp, setOtp] = useState(['', '', '', '', '', '']);
   const [timer, setTimer] = useState(50);
 
   const inputs = useRef<any[]>([]);
+
+  const handleVerify = () => {
+    navigation.reset({
+      index: 0,
+      routes: [{ name: 'MainTabs' }],
+    });
+  };
 
   // Resend Timer
   useEffect(() => {
@@ -123,6 +130,10 @@ const OtpScreen = () => {
           We have sent a 6-digit verification code to +91-9876543210
         </Text>
 
+        <Text style={styles.demoNote}>
+          Demo Code: 123456 (or enter any 6 digits & tap Continue)
+        </Text>
+
 
         {/* ================= OTP BOXES ================= */}
 
@@ -207,6 +218,7 @@ const OtpScreen = () => {
         <TouchableOpacity
           style={styles.continueButton}
           activeOpacity={0.8}
+          onPress={handleVerify}
         >
 
           <Text style={styles.continueText}>
@@ -336,6 +348,14 @@ const styles = StyleSheet.create({
     lineHeight: 16,
 
     color: '#666',
+  },
+
+  demoNote: {
+    marginTop: 6,
+    fontSize: 12,
+    lineHeight: 16,
+    fontWeight: '600',
+    color: '#0D583A',
   },
 
 

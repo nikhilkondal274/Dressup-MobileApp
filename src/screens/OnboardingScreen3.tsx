@@ -9,6 +9,7 @@ import Logo from '../assets/Images/Logo.svg';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useNavigation } from '@react-navigation/native';
 import RArrow from '../assets/Icons/RArrow.svg';
+import BackArrow from '../assets/Icons/BackArrow.svg';
 
 const OnboardingScreen3 = () => {
   const navigation = useNavigation<any>();
@@ -22,7 +23,12 @@ const OnboardingScreen3 = () => {
         />
         
         <View style={styles.header}>
-          <Logo width={110} height={60}/>
+          <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+            <TouchableOpacity onPress={() => navigation.goBack()} activeOpacity={0.7} style={{ padding: 4 }}>
+              <BackArrow width={22} height={22} />
+            </TouchableOpacity>
+            <Logo width={110} height={60}/>
+          </View>
           <TouchableOpacity onPress={() => navigation.navigate('WelcomeScreen')}>
             <Text style={styles.skip}>Skip</Text>
           </TouchableOpacity>
