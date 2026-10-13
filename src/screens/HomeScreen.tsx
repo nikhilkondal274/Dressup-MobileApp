@@ -98,7 +98,7 @@ const HomeScreen = ({navigation}: any) => {
       navigation.navigate('Account')
     } />
 
-  <AiMeasureBanner />
+  <AiMeasureBanner onPress={() => navigation.navigate('MeasurementScreen')} />
 
   <DailyDrops products={dailyProducts} />
 

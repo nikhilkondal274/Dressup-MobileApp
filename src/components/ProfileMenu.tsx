@@ -23,14 +23,14 @@ const ProfileMenu: React.FC<ProfileMenuProps> = ({ navigation }) => {
       title: 'Cart',
       subtitle: '3 items. ₹2,04,000',
       Icon: Cart,
-      screen: 'Cart',
+      screen: 'CartScreen',
     },
     {
       id: '2',
       title: 'Measurements',
       subtitle: '4 saved profiles',
       Icon: InchTape,
-      screen: 'Measurements',
+      screen: 'MeasurementScreen',
     },
     {
       id: '3',
@@ -44,7 +44,7 @@ const ProfileMenu: React.FC<ProfileMenuProps> = ({ navigation }) => {
       title: 'Settings',
       subtitle: 'Notifications, privacy',
       Icon: Setting,
-      screen: 'Settings',
+      screen: 'SettingsScreen',
     },
   ];
 

@@ -62,7 +62,7 @@ const OrderSuccessScreen = ({ navigation }: any) => {
         <View style={styles.buttonSection}>
           <OrderSuccessButtons
             onBackHome={() => navigation.navigate('MainTabs')}
-            onTrackOrder={() => navigation.navigate('MainTabs')}
+            onTrackOrder={() => navigation.navigate('OrderHistory')}
           />
         </View>
 

@@ -15,13 +15,13 @@ import OrderSummary from'./src/screens/OrderSummary';
 import AddFamilyMemberScreen from './src/screens/AddFamilyMemberScreen';
 import PaymentScreen from './src/screens/PaymentScreen';
 import OrderSuccessScreen from './src/screens/OrderSuccessScreen';
-
-
-
+import NotificationScreen from './src/screens/NotificationScreen';
+import CartScreen from './src/screens/CartScreen';
+import MeasurementScreen from './src/screens/MeasurementScreen';
+import OrderHistory from './src/screens/OrderHistory';
+import SettingsScreen from './src/screens/SettingsScreen';
 
 import React from 'react' 
-
-
 
 const Stack = createNativeStackNavigator();
 
@@ -43,9 +43,11 @@ const App = () => {
         <Stack.Screen name="AddFamilyMemberScreen" component={AddFamilyMemberScreen} options={{  headerShown: false,}}/>
         <Stack.Screen name="PaymentScreen" component={PaymentScreen} options={{  headerShown: false,}}/>
         <Stack.Screen name="OrderSuccessScreen" component={OrderSuccessScreen} options={{  headerShown: false,}}/>
-
-
-        
+        <Stack.Screen name="NotificationScreen" component={NotificationScreen}  />
+        <Stack.Screen name="CartScreen" component={CartScreen}  />
+        <Stack.Screen name="MeasurementScreen" component={MeasurementScreen}  />
+        <Stack.Screen name="OrderHistory" component={OrderHistory}  />
+        <Stack.Screen name="SettingsScreen" component={SettingsScreen}  />
       </Stack.Navigator>
     </NavigationContainer>
   )
