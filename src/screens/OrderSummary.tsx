@@ -30,12 +30,12 @@ const navigation = useNavigation();
 
       
       <DeliveryAddressCard
-        name="Nikhil"
+        name="Priya Sharma"
         type="Home"
-        address="House No. 1001, Near xxxx Communication, Ambedkar Awas Yojna, Sector 55, Near Govt Model School."
-        city="Chandigarh"
-        pincode="160055"
-        phone="+91-7346963450"
+        address="B-42, Gulmohar Avenue, Defence Colony"
+        city="New Delhi"
+        pincode="110024"
+        phone="+91 98765 43210"
         onChangePress={() => { }} />  
 
         <OrderProductCard

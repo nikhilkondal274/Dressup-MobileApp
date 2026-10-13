@@ -14,7 +14,17 @@ import Notification from '../assets/Icons/Notification.svg';
 
 
 
-const Homeheader = ({ name = 'Priya', onNotificationPress,onProfilePress,}) => {
+interface HomeheaderProps {
+  name?: string;
+  onNotificationPress?: () => void;
+  onProfilePress?: () => void;
+}
+
+const Homeheader: React.FC<HomeheaderProps> = ({
+  name = 'Priya',
+  onNotificationPress,
+  onProfilePress,
+}) => {
 
 
 
@@ -45,7 +55,7 @@ const Homeheader = ({ name = 'Priya', onNotificationPress,onProfilePress,}) => {
           onPress={onNotificationPress}
           activeOpacity={0.7}
         >
-          <Notification width={28} height={28} style={styles.bellIcon}/>
+          <Notification width={28} height={28} fill="#004D35" />
 
           <View style={styles.notificationDot} />
         </TouchableOpacity>
@@ -95,7 +105,9 @@ const styles = StyleSheet.create({
     justifyContent:"space-between",
   },
 
-   
+  content: {
+    flex: 1,
+  },
 
   welcomeText: {
     fontSize: 11,
@@ -127,19 +139,15 @@ const styles = StyleSheet.create({
     position: 'relative',
   },
 
-  bellIcon: {
-    color: '#004D35',
+  notificationDot: {
+    position: 'absolute',
+    width: 8,
+    height: 8,
+    borderRadius: 4,
+    backgroundColor: '#E14A3B',
+    right: 1,
+    top: 6,
   },
-
-//   notificationDot: {
-//     position: 'absolute',
-//     width: 8,
-//     height: 8,
-//     borderRadius: 4,
-//     backgroundColor: '#E14A3B',
-//     right: 1,
-//     top: 6,
-//   },
 
   profileButton: {
     width: 30,

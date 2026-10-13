@@ -12,7 +12,7 @@ import Product3 from '../assets/Images/Product3.png';
 
 
 
-const CatalogScreen = ({ navigation }) => {
+const CatalogScreen = ({ navigation }: any) => {
 
 
    const products = [
@@ -64,7 +64,7 @@ const CatalogScreen = ({ navigation }) => {
       <CategoryFilter />
       <ScrollView>
       <DailyDropsGrid products={products}
-       onProductPress={(item) => navigation.navigate('ProductDetailsScreen', { product: item, }) }/>
+       onProductPress={(item: any) => navigation.navigate('ProductDetailsScreen', { product: item }) }/>
       </ScrollView>
     </View>
   )

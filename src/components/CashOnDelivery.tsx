@@ -14,7 +14,13 @@ import COD from '../assets/Icons/COD.svg'
 // import CODIcon from '../assets/Icons/CODIcon.svg';
 // import Arrow from '../assets/Icons/Arrow.svg';
 
-const CashOnDelivery = ({
+interface CashOnDeliveryProps {
+  fee?: string;
+  defaultExpanded?: boolean;
+  onPlaceOrder?: () => void;
+}
+
+const CashOnDelivery: React.FC<CashOnDeliveryProps> = ({
   fee = '₹250',
   defaultExpanded = true,
   onPlaceOrder,
@@ -49,7 +55,7 @@ const CashOnDelivery = ({
                         { rotate: isExpanded ? '180deg' : '0deg' },
                       ],
                     },
-                  ]} />
+                  ] as any} />
 
       </TouchableOpacity>
 

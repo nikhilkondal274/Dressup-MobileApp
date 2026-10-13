@@ -95,14 +95,13 @@ const popularProducts = [
 
 
 
-const ProductDetailsScreen = ({ route, navigation }) => {
+const ProductDetailsScreen = ({ route, navigation }: any) => {
 
   const product = route?.params?.product;
 
   const [selectedType, setSelectedType] = useState('ready');
   const [isFavorite, setIsFavorite] = useState(false);
   
-
 
   return (
     <SafeAreaView
@@ -112,7 +111,6 @@ const ProductDetailsScreen = ({ route, navigation }) => {
 
       <StatusBar
         barStyle="dark-content"
-        backgroundColor="#FFFFFF"
       />
 
 
@@ -124,14 +122,12 @@ const ProductDetailsScreen = ({ route, navigation }) => {
   style={styles.headerButton}
   activeOpacity={0.5}
   onPress={() => {
-    console.log('BACK PRESSED');
     navigation.goBack();
   }}
 >
   <BackArrow
     width={32}
     height={32}
-    pointerEvents="none"
   />
 </TouchableOpacity>
 
@@ -144,7 +140,7 @@ const ProductDetailsScreen = ({ route, navigation }) => {
         <View style={styles.headerRight}>
 
           <TouchableOpacity
-            style={styles.heartButton}
+            style={styles.headerButton}
             activeOpacity={0.7}
             onPress={() => setIsFavorite(!isFavorite)}
           >
@@ -365,7 +361,7 @@ const ProductDetailsScreen = ({ route, navigation }) => {
         <SizeSelector defaultSize="S" />
         <CraftsmanshipDetails />
         <CustomerReviews />
-        <PopularThisWeek products={popularProducts} onProductPress={(item) => navigation.push('ProductDetails', {product: item,})}/>
+        <PopularThisWeek products={popularProducts} onProductPress={(item: any) => navigation.navigate('ProductDetailsScreen', { product: item })}/>
 
 
       </ScrollView>

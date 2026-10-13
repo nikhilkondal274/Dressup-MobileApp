@@ -9,7 +9,11 @@ import {
 import SCANR from '../assets/Icons/SCANR.svg';
 import RArrow from '../assets/Icons/RArrow.svg';
 
-const AiMeasureBanner = ({ onPress }) => {
+interface AiMeasureBannerProps {
+  onPress?: () => void;
+}
+
+const AiMeasureBanner: React.FC<AiMeasureBannerProps> = ({ onPress }) => {
   return (
     <TouchableOpacity
       style={styles.container}

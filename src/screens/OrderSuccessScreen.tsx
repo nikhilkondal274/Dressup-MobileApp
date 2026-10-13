@@ -13,7 +13,7 @@ import OrderDetailsCard from '../components/OrderDetailsCard';
 import OrderStatusBanner from '../components/OrderStatusBanner';
 import OrderSuccessButtons from '../components/OrderSuccessButtons';
 
-const OrderSuccessScreen = () => {
+const OrderSuccessScreen = ({ navigation }: any) => {
   return (
     <SafeAreaView
       style={styles.safeArea}
@@ -60,7 +60,10 @@ const OrderSuccessScreen = () => {
 
         {/* BUTTONS */}
         <View style={styles.buttonSection}>
-          <OrderSuccessButtons />
+          <OrderSuccessButtons
+            onBackHome={() => navigation.navigate('MainTabs')}
+            onTrackOrder={() => navigation.navigate('MainTabs')}
+          />
         </View>
 
       </ScrollView>

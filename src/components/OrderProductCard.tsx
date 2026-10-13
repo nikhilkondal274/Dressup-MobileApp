@@ -1,12 +1,24 @@
-    import React from 'react';
+import React from 'react';
 import {
   View,
   Text,
   Image,
   StyleSheet,
+  ImageSourcePropType,
 } from 'react-native';
 
-const OrderProductCard = ({
+export interface OrderProductCardProps {
+  image?: ImageSourcePropType;
+  name?: string;
+  category?: string;
+  productCode?: string;
+  rating?: string;
+  discount?: string;
+  oldPrice?: string;
+  price?: string;
+}
+
+const OrderProductCard: React.FC<OrderProductCardProps> = ({
   image,
   name = 'Noor Bridal Lehnga',
   category = 'Bridal',

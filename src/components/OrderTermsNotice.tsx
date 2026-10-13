@@ -6,10 +6,16 @@ import {
   Linking,
 } from 'react-native';
 
-const OrderTermsNotice = ({
+interface OrderTermsNoticeProps {
+  companyName?: string;
+  termsUrl?: string;
+  privacyUrl?: string;
+}
+
+const OrderTermsNotice: React.FC<OrderTermsNoticeProps> = ({
   companyName = 'DRESSIDE',
-  termsUrl,
-  privacyUrl,
+  termsUrl = 'https://dresside.com/terms',
+  privacyUrl = 'https://dresside.com/privacy',
 }) => {
 
   const openTerms = () => {

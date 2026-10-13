@@ -33,8 +33,6 @@ const navigation = useNavigation();
 
       {/* Transparent Status Bar */}
       <StatusBar
-        translucent
-        backgroundColor="transparent"
         barStyle="dark-content"
       />
 

@@ -15,7 +15,7 @@ import AlterationRequests from '../components/AlterationRequests';
 
 
 
-const ProfileScreen = ({ navigation }) => {
+const ProfileScreen = ({ navigation }: any) => {
   return (
     <View style={styles.container}>
 

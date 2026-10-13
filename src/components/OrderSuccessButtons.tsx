@@ -6,7 +6,12 @@ import {
   StyleSheet,
 } from 'react-native';
 
-const OrderSuccessButtons = ({
+interface OrderSuccessButtonsProps {
+  onTrackOrder?: () => void;
+  onBackHome?: () => void;
+}
+
+const OrderSuccessButtons: React.FC<OrderSuccessButtonsProps> = ({
   onTrackOrder,
   onBackHome,
 }) => {

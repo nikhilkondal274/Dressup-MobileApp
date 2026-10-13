@@ -16,10 +16,14 @@ import Share from '../assets/Icons/Share.svg'
 
 
 
-const ProfileAccountCard = ({
+interface ProfileAccountCardProps {
+  name?: string;
+  email?: string;
+  initial?: string;
+  onSharePress?: () => void;
+}
 
-
-
+const ProfileAccountCard: React.FC<ProfileAccountCardProps> = ({
   name = 'Priya Sharma',
   email = 'priya.sharma@gmail.com',
   initial = 'P',

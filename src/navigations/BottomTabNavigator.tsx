@@ -28,7 +28,7 @@ import Profile from '../assets/Icons/Profile.svg';
 const Tab = createBottomTabNavigator();
 
 
-const ScanButton = ({ children, onPress }) => {
+const ScanButton = ({ children, onPress }: any) => {
   return (
     <TouchableOpacity
       activeOpacity={0.9}

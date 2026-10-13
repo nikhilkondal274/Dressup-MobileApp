@@ -7,7 +7,14 @@ import {
 } from 'react-native';
 
 
-const SizeSelector = ({
+interface SizeSelectorProps {
+  sizes?: string[];
+  defaultSize?: string;
+  onSizeChange?: (size: string) => void;
+  onSizeGuidePress?: () => void;
+}
+
+const SizeSelector: React.FC<SizeSelectorProps> = ({
   sizes = ['XS', 'S', 'M', 'L', 'XL', 'XXL'],
   defaultSize = 'S',
   onSizeChange,
@@ -17,7 +24,7 @@ const SizeSelector = ({
   const [selectedSize, setSelectedSize] = useState(defaultSize);
 
 
-  const handleSizePress = (size) => {
+  const handleSizePress = (size: string) => {
     setSelectedSize(size);
     onSizeChange?.(size);
   };

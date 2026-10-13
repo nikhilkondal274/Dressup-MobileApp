@@ -6,7 +6,13 @@ import {
   TouchableOpacity,
 } from 'react-native';
 
-const OrderBottomAction = ({
+interface OrderBottomActionProps {
+  oldPrice?: string;
+  price?: string;
+  onContinue?: () => void;
+}
+
+const OrderBottomAction: React.FC<OrderBottomActionProps> = ({
   oldPrice = '₹1,95,000',
   price = '₹1,85,000',
   onContinue,

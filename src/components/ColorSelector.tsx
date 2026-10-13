@@ -7,12 +7,32 @@ import {
 } from 'react-native';
 
 
-const ColorSelector = ({colors = [], defaultColor, onColorChange,}) => {
+export interface ColorItem {
+  id: number;
+  name: string;
+  color: string;
+  light?: boolean;
+}
 
-  const [selectedColor, setSelectedColor] = useState( defaultColor || colors[0] );
+interface ColorSelectorProps {
+  colors?: ColorItem[];
+  defaultColor?: ColorItem;
+  onColorChange?: (color: ColorItem) => void;
+}
 
+const ColorSelector: React.FC<ColorSelectorProps> = ({
+  colors = [],
+  defaultColor,
+  onColorChange,
+}) => {
+  const [selectedColor, setSelectedColor] = useState<ColorItem | undefined>(
+    defaultColor || colors[0]
+  );
 
-  const handleColorPress = (item) => { setSelectedColor(item); onColorChange?.(item); };
+  const handleColorPress = (item: ColorItem) => {
+    setSelectedColor(item);
+    onColorChange?.(item);
+  };
 
 
   return (

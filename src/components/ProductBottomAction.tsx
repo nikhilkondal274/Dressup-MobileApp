@@ -10,7 +10,13 @@ import Heart from '../assets/Icons/Heart.svg';
 import Catalog from '../assets/Icons/Catalog.svg';
 
 
-const ProductBottomAction = ({
+interface ProductBottomActionProps {
+  price?: string;
+  onAddToBag?: () => void;
+  onWishlistPress?: () => void;
+}
+
+const ProductBottomAction: React.FC<ProductBottomActionProps> = ({
   price = '₹1,85,000',
   onAddToBag,
   onWishlistPress,

@@ -8,7 +8,13 @@ import {
 } from 'react-native';
 
 
-const DailyDropsGrid = ({
+interface DailyDropsGridProps {
+  products?: any[];
+  onProductPress?: (item: any) => void;
+  onFavoritePress?: (item: any) => void;
+}
+
+const DailyDropsGrid: React.FC<DailyDropsGridProps> = ({
   products = [],
   onProductPress,
   onFavoritePress,
@@ -125,13 +131,17 @@ const styles = StyleSheet.create({
 
   /* ---------------- IMAGE ---------------- */
 
-  
+  imageContainer: {
+    width: '100%',
+    position: 'relative',
+    borderRadius: 12,
+    overflow: 'hidden',
+  },
 
   productImage: {
     width: '100%',
-    height: '190',
-    borderRadius:12,
-
+    height: 190,
+    borderRadius: 12,
   },
 
 

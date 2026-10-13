@@ -33,11 +33,7 @@ const WelcomeScreen = () => {
   return (
     <View style={styles.container}>
 
-        <StatusBar
-    translucent
-    backgroundColor="transparent"
-    barStyle="dark-content"
-  />
+        <StatusBar barStyle="dark-content" />
 
       {/* HERO */}
       <View style={styles.heroSection}>

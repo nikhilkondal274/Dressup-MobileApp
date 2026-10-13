@@ -12,9 +12,21 @@ import {
 
 
 
-const DailyDrops = ({ products = [], onSeeAllPress, onProductPress, onFavoritePress,}) => {
+interface DailyDropsProps {
+  products?: any[];
+  onSeeAllPress?: () => void;
+  onProductPress?: (item: any) => void;
+  onFavoritePress?: (item: any) => void;
+}
 
-  const renderProduct = ({ item }) => {
+const DailyDrops: React.FC<DailyDropsProps> = ({
+  products = [],
+  onSeeAllPress,
+  onProductPress,
+  onFavoritePress,
+}) => {
+
+  const renderProduct = ({ item }: { item: any }) => {
     return (
       <TouchableOpacity
         style={styles.productCard}

@@ -74,7 +74,7 @@ const gridProducts = [
 ];
 
 
-const HomeScreen = ({navigation}) => {
+const HomeScreen = ({navigation}: any) => {
   
 
 
@@ -87,14 +87,12 @@ const HomeScreen = ({navigation}) => {
     <ScrollView showsVerticalScrollIndicator={false}>
       <StatusBar
         barStyle="dark-content"
-        backgroundColor="#FFFDF9"
-        translucent={false}
       />
 
   <Homeheader
-    name="Niku"
+    name="Priya"
     onNotificationPress={() =>
-      navigation.navigate('Notifications')
+      navigation.navigate('NotificationScreen')
     }
     onProfilePress={() =>
       navigation.navigate('Account')
@@ -105,9 +103,9 @@ const HomeScreen = ({navigation}) => {
   <DailyDrops products={dailyProducts} />
 
   <CoupleTwinning image={require('../assets/Images/CoupleImg.png')}
-onPress={() => navigation.navigate('CoupleCollection')}/>
+onPress={() => navigation.navigate('CatalogScreen')}/>
 
-  <DailyDropsGrid onProductPress={(item) => navigation.navigate('ProductDetailsScreen', { product: item, }) }
+  <DailyDropsGrid onProductPress={(item: any) => navigation.navigate('ProductDetailsScreen', { product: item }) }
     products={gridProducts} />
 
 </ScrollView>

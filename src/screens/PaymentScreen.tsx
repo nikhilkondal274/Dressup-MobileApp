@@ -53,8 +53,10 @@ const navigation = useNavigation();
 export default PaymentScreen
 
 const styles = StyleSheet.create({
-
-
-
-
-})
+  scrollView: {
+    flex: 1,
+  },
+  scrollContent: {
+    paddingBottom: 40,
+  },
+});

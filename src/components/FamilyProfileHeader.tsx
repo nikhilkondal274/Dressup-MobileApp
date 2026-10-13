@@ -11,7 +11,11 @@ import AddIcon from '../assets/Icons/AddIcon.svg'
 
 
 
-const FamilyProfileHeader = ({ onAddPress }) => {
+interface FamilyProfileHeaderProps {
+  onAddPress?: () => void;
+}
+
+const FamilyProfileHeader: React.FC<FamilyProfileHeaderProps> = ({ onAddPress }) => {
 
 
   return (

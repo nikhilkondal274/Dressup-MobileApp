@@ -9,7 +9,15 @@ import {
 import UPI from '../assets/Icons/UPI.svg'
 import DownArrow from '../assets/Icons/DownArrow.svg'
 
-const UPIPaymentCard = ({
+interface UPIPaymentCardProps {
+  amount?: string;
+  defaultExpanded?: boolean;
+  onVerify?: (upiId: string) => void;
+  onPay?: (upiId?: string) => void;
+  onHowToFind?: () => void;
+}
+
+const UPIPaymentCard: React.FC<UPIPaymentCardProps> = ({
   amount = '₹1,85,000',
   defaultExpanded = true,
   onVerify,
@@ -48,7 +56,7 @@ const UPIPaymentCard = ({
                 { rotate: isExpanded ? '180deg' : '0deg' },
               ],
             },
-          ]} />
+          ] as any} />
         
       </TouchableOpacity>
 
@@ -159,7 +167,7 @@ const UPIPaymentCard = ({
 
 /* ---------------- RADIO BUTTON ---------------- */
 
-const RadioButton = ({ selected }) => {
+const RadioButton = ({ selected }: { selected?: boolean }) => {
   return (
     <View
       style={[

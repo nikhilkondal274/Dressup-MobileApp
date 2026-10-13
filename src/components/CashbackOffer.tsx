@@ -5,7 +5,14 @@ import {
   StyleSheet,
 } from 'react-native';
 
-const CashbackOffer = ({
+interface CashbackOfferProps {
+  cashback?: string;
+  description?: string;
+  leftIcon?: React.ReactNode;
+  rightIcon?: React.ReactNode;
+}
+
+const CashbackOffer: React.FC<CashbackOfferProps> = ({
   cashback = '5% cashback',
   description = 'Claim now with payment offers',
   leftIcon,

@@ -19,7 +19,7 @@ const OtpScreen = () => {
   const [otp, setOtp] = useState(['', '', '', '', '', '']);
   const [timer, setTimer] = useState(50);
 
-  const inputs = useRef([]);
+  const inputs = useRef<any[]>([]);
 
   // Resend Timer
   useEffect(() => {
@@ -34,7 +34,7 @@ const OtpScreen = () => {
 
 
   // OTP Input
-  const handleChange = (text, index) => {
+  const handleChange = (text: string, index: number) => {
     const value = text.replace(/[^0-9]/g, '');
 
     const newOtp = [...otp];
@@ -49,7 +49,7 @@ const OtpScreen = () => {
 
 
   // Backspace
-  const handleKeyPress = (event, index) => {
+  const handleKeyPress = (event: any, index: number) => {
     if (
       event.nativeEvent.key === 'Backspace' &&
       otp[index] === '' &&
@@ -80,8 +80,6 @@ const OtpScreen = () => {
     >
 
       <StatusBar
-        translucent
-        backgroundColor="transparent"
         barStyle="light-content"
       />
 
@@ -135,7 +133,7 @@ const OtpScreen = () => {
             <TextInput
               key={index}
 
-              ref={ref => {
+              ref={(ref: any) => {
                 inputs.current[index] = ref;
               }}
 

@@ -148,7 +148,7 @@ const MeasurementCard = () => {
 
 export default MeasurementCard;
 
-const styles = {
+const styles = StyleSheet.create({
 
   cardWrapper: {
     width: 205,
@@ -161,7 +161,9 @@ const styles = {
     backgroundColor: 'rgba(255, 255, 255, 0.35)',
   },
 
-  
+  glassOverlay: {
+    ...StyleSheet.absoluteFill,
+  },
 
   scanIcon: {
     width: 44,
@@ -243,4 +245,4 @@ smallIcon: {
     fontFamily: 'Manrope-Medium',
   },
 
-};
+});

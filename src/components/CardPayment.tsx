@@ -15,7 +15,13 @@ import Card from '../assets/Icons/Card.svg'
 // import CardIcon from '../assets/Icons/CardIcon.svg';
 // import Arrow from '../assets/Icons/Arrow.svg';
 
-const CardPayment = ({
+interface CardPaymentProps {
+  amount?: string;
+  defaultExpanded?: boolean;
+  onPay?: (data?: any) => void;
+}
+
+const CardPayment: React.FC<CardPaymentProps> = ({
   amount = '₹1,85,000',
   defaultExpanded = true,
   onPay,
@@ -29,7 +35,7 @@ const CardPayment = ({
   const [cardError, setCardError] = useState(false);
 
   // CARD NUMBER FORMAT
-  const handleCardNumber = value => {
+  const handleCardNumber = (value: string) => {
     const cleaned = value.replace(/\D/g, '').slice(0, 16);
 
     const formatted = cleaned
@@ -44,7 +50,7 @@ const CardPayment = ({
   };
 
   // EXPIRY FORMAT MM / YY
-  const handleExpiry = value => {
+  const handleExpiry = (value: string) => {
     const cleaned = value.replace(/\D/g, '').slice(0, 4);
 
     if (cleaned.length > 2) {
@@ -103,7 +109,7 @@ const CardPayment = ({
                         { rotate: isExpanded ? '180deg' : '0deg' },
                       ],
                     },
-                  ]} />
+                  ] as any} />
 
       </TouchableOpacity>
 

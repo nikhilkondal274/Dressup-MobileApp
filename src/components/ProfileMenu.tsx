@@ -11,7 +11,11 @@ import InchTape from '../assets/Icons/InchTape.svg';
 import O2 from '../assets/Icons/O2.svg';
 import Setting from '../assets/Icons/Setting.svg';
 
-const ProfileMenu = ({ navigation }) => {
+interface ProfileMenuProps {
+  navigation?: any;
+}
+
+const ProfileMenu: React.FC<ProfileMenuProps> = ({ navigation }) => {
 
   const menuItems = [
     {

@@ -10,7 +10,7 @@ import {
 
 import Slider from '@react-native-community/slider';
 
-const AddFamilyMemberScreen = ({ navigation }) => {
+const AddFamilyMemberScreen = ({ navigation }: any) => {
 
   const [name, setName] = useState('');
   const [relationship, setRelationship] = useState('');

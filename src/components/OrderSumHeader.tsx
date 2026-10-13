@@ -9,7 +9,12 @@ import {
 import BackArrow from '../assets/Icons/BackArrow.svg';
 import Tickk from '../assets/Icons/Tickk.svg'
 
-const OrderSumHeader = ({
+interface OrderSumHeaderProps {
+  navigation?: any;
+  currentStep?: number;
+}
+
+const OrderSumHeader: React.FC<OrderSumHeaderProps> = ({
   navigation,
   currentStep = 2,
 }) => {

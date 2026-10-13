@@ -16,7 +16,12 @@ const CARD_WIDTH = width * 0.54;
 const CARD_GAP = 16;
 
 
-const PopularThisWeek = ({
+interface PopularThisWeekProps {
+  products?: any[];
+  onProductPress?: (item: any) => void;
+}
+
+const PopularThisWeek: React.FC<PopularThisWeekProps> = ({
   products = [],
   onProductPress,
 }) => {
@@ -24,7 +29,7 @@ const PopularThisWeek = ({
   const [activeIndex, setActiveIndex] = useState(0);
 
 
-  const handleScroll = (event) => {
+  const handleScroll = (event: any) => {
 
     const scrollX = event.nativeEvent.contentOffset.x;
 
