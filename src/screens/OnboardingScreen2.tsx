@@ -25,9 +25,9 @@ const OnboardingScreen2 = () => {
         
         <View style={styles.header}>
           <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
-            <TouchableOpacity onPress={() => navigation.goBack()} activeOpacity={0.7} style={{ padding: 4 }}>
+            {/* <TouchableOpacity onPress={() => navigation.goBack()} activeOpacity={0.7} style={{ padding: 4 }}>
               <BackArrow width={22} height={22} />
-            </TouchableOpacity>
+            </TouchableOpacity> */}
             <Logo width={110} height={60}/>
           </View>
           <TouchableOpacity onPress={() => navigation.navigate('WelcomeScreen')}>

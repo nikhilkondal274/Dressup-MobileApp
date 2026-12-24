@@ -6,12 +6,17 @@ import {
 } from 'react-native';
   
 
+
+
+
 import Scantag from '../assets/Icons/Scantag.svg';
-import Top from '../assets/Icons/top.svg';
+import Top from '../assets/Icons/Top.svg';
 import Tick from '../assets/Icons/Tick.svg';
 import More from '../assets/Icons/More.svg';
 
 import LinearGradient from 'react-native-linear-gradient';
+
+
 
 
 
@@ -32,6 +37,7 @@ const MeasurementCard = () => {
 
       {/* Scan Icon */}
       <View style={styles.scanIcon}>
+
         <Scantag width={24} height={24}/>
       </View>
 
@@ -156,7 +162,7 @@ const styles = StyleSheet.create({
     borderRadius: 20,
     overflow: 'hidden',
     borderWidth: 1,
-    borderColor: 'rgba(217, 154, 67, 0.4)',
+    borderColor: 'rgba(240, 238, 237, 0.4)',
     padding: 16,
     backgroundColor: 'rgba(255, 255, 255, 0.35)',
   },

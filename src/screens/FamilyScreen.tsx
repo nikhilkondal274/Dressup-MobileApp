@@ -14,6 +14,7 @@ const FamilyScreen = () => {
   return (
     <View>
       <FamilyProfileHeader onAddPress={() => navigation.navigate('AddFamilyMemberScreen')} />
+        
         <ScrollView contentContainerStyle={{  paddingBottom: 240,}} showsVerticalScrollIndicator={false}>
         <FamilyProfileCard />
         </ScrollView>

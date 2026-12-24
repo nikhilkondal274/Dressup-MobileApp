@@ -201,9 +201,10 @@ const styles = StyleSheet.create({
     padding: 5,
   },
 
+  
   skipText: {
     fontSize: 18,
-    color: '#171717',
+    color: '#f7f7f7',
     fontFamily: 'CormorantGaramond-Medium',
   },
 

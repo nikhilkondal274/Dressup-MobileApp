@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+  import React, { useState } from 'react';
 import {
   View,
   Text,
@@ -32,7 +32,7 @@ const AddFamilyMemberScreen = ({ navigation }: any) => {
           <Text style={styles.heading}>
             Add Family Member
           </Text>
-
+          
           <TouchableOpacity
             activeOpacity={0.7}
             onPress={() => navigation.goBack()}
@@ -82,7 +82,7 @@ const AddFamilyMemberScreen = ({ navigation }: any) => {
             />
 
           </View>
-
+    
 
           <View style={styles.halfField}>
 

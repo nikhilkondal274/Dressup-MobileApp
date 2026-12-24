@@ -9,7 +9,7 @@ import Logo from '../assets/Images/Logo.svg';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useNavigation } from '@react-navigation/native';
 import RArrow from '../assets/Icons/RArrow.svg';
-import BackArrow from '../assets/Icons/BackArrow.svg';
+// import BackArrow from '../assets/Icons/BackArrow.svg';
 
 const OnboardingScreen3 = () => {
   const navigation = useNavigation<any>();
@@ -24,9 +24,11 @@ const OnboardingScreen3 = () => {
         
         <View style={styles.header}>
           <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
-            <TouchableOpacity onPress={() => navigation.goBack()} activeOpacity={0.7} style={{ padding: 4 }}>
+
+            {/* <TouchableOpacity onPress={() => navigation.goBack()} activeOpacity={0.7} style={{ padding: 4 }}>
               <BackArrow width={22} height={22} />
-            </TouchableOpacity>
+            </TouchableOpacity> */}
+
             <Logo width={110} height={60}/>
           </View>
           <TouchableOpacity onPress={() => navigation.navigate('WelcomeScreen')}>
@@ -34,7 +36,7 @@ const OnboardingScreen3 = () => {
           </TouchableOpacity>
         </View>
 
-        <View style={{paddingHorizontal: 24, zIndex: 2}}>
+        <View style={{paddingHorizontal: 2, zIndex: 2}}>
           <Text style={styles.heading}>
             Your Wardrobe,{'\n'}Reimagined
           </Text>
@@ -100,14 +102,14 @@ const styles = StyleSheet.create({
     marginTop: 30,
   },
   description: {
-    fontSize: 16,
-    lineHeight: 24,
+    fontSize: 10,
+    lineHeight: 4,
     color: '#444',
-    marginTop: 16,
+    backgroundColor:"#fff",
   },
+
   categories: {
-    marginTop: 40,
-    zIndex: 10,
+    marginTop: 60,
     alignSelf: 'flex-start',
   },
   separator: {

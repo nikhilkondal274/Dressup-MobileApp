@@ -35,6 +35,7 @@ const OnboardingScreen = () => {
         <View style={styles.categories}>
           <View style={[styles.separator, { width: 40 }]} />
           <Text style={styles.category}>SUITS</Text>
+          <View style={[styles.separator, { width: 64 }]} />
           <Text style={styles.category}>LEHENGAS</Text>
           
           <View style={[styles.separator, { width: 80 }]} />
@@ -47,6 +48,8 @@ const OnboardingScreen = () => {
         </View>
       ),
     },
+
+
     {
       id: '2',
       image: require('../assets/Images/Boarding2.png'),
@@ -59,6 +62,8 @@ const OnboardingScreen = () => {
         </View>
       ),
     },
+
+
     {
       id: '3',
       image: require('../assets/Images/Boarding3.png'),
@@ -67,14 +72,16 @@ const OnboardingScreen = () => {
       description: 'Explore timeless suits, lehengas\nand contemporary looks curated\nfor every occasion.',
       component: (
         <View style={styles.categories}>
-          <View style={[styles.separator, { width: 40 }]} />
+          <View style={[styles.separator, { width: 80 }]} />
           <Text style={styles.category}>TRADITIONAL</Text>
+          <View style={[styles.separator, { width: 60 }]} />
+
           <Text style={styles.category}>MODERN</Text>
           
-          <View style={[styles.separator, { width: 80 }]} />
+          <View style={[styles.separator, { width: 60 }]} />
           <Text style={styles.category}>LUXURY</Text>
           
-          <View style={[styles.separator, { width: 100 }]} />
+          <View style={[styles.separator, { width: 70 }]} />
           <Text style={styles.category}>EVERYDAY</Text>
           <Text style={styles.category}>FOR EVERY YOU</Text>
         </View>
@@ -102,6 +109,8 @@ const OnboardingScreen = () => {
     setCurrentIndex(index);
   };
 
+
+
   const renderItem = ({ item }: { item: any }) => (
     <View style={{ width, flex: 1 }}>
       <Image source={item.image} style={[styles.modelImage, item.imageStyle]} />
@@ -114,11 +123,13 @@ const OnboardingScreen = () => {
     </View>
   );
 
+
+
   return (
     <SafeAreaView style={styles.container}>
       <View style={styles.absoluteHeader}>
         <View style={styles.headerLeft}>
-          {currentIndex > 0 && (
+          {/* {currentIndex > 0 && (
             <TouchableOpacity
               onPress={goPrev}
               style={styles.headerBackButton}
@@ -126,13 +137,15 @@ const OnboardingScreen = () => {
             >
               <BackArrow width={22} height={22} />
             </TouchableOpacity>
-          )}
+          )} */}
           <Logo width={110} height={60} />
         </View>
         <TouchableOpacity onPress={() => navigation.navigate('WelcomeScreen')}>
           <Text style={styles.skip}>Skip</Text>
         </TouchableOpacity>
       </View>
+
+
 
       <FlatList
         ref={flatListRef}
@@ -147,6 +160,8 @@ const OnboardingScreen = () => {
         scrollEventThrottle={16}
       />
 
+
+
       <View style={styles.pagination}>
         {slides.map((_, index) => (
           <View
@@ -157,15 +172,7 @@ const OnboardingScreen = () => {
       </View>
 
       <View style={styles.bottomControls}>
-        {currentIndex > 0 && (
-          <TouchableOpacity
-            onPress={goPrev}
-            style={styles.prevButton}
-            activeOpacity={0.8}
-          >
-            <Text style={styles.prevText}>Back</Text>
-          </TouchableOpacity>
-        )}
+        
         <TouchableOpacity onPress={goNext} style={styles.nextButtonDynamic} activeOpacity={0.8}>
           <Text style={styles.nextText}>
             {currentIndex === slides.length - 1 ? 'Start Exploring' : 'Next'}
@@ -177,7 +184,13 @@ const OnboardingScreen = () => {
   );
 };
 
+
+
+
+
 export default OnboardingScreen;
+
+
 
 const styles = StyleSheet.create({
   container: {
@@ -219,22 +232,22 @@ const styles = StyleSheet.create({
     marginTop: 130,
   },
   heading: {
-    fontSize: 48,
+    fontSize: 46,
     color: '#171717',
     fontFamily: 'CormorantGaramond-Medium',
-    marginTop: 0,
+    marginTop: -20,
     lineHeight: 52,
   },
   description: {
-    fontSize: 15,
-    lineHeight: 24,
+    fontSize: 14,
+    lineHeight: 22,
     color: '#444444',
     marginTop: 10,
     fontFamily: 'Manrope-Medium',
+    
   },
   categories: {
-    marginTop: 35,
-    zIndex: 10,
+    marginTop: 45,
     alignSelf: 'flex-start',
   },
   separator: {
@@ -243,18 +256,20 @@ const styles = StyleSheet.create({
     marginVertical: 10,
   },
   category: {
-    fontSize: 14,
+    fontSize: 13,
     letterSpacing: 1.5,
     color: '#171717',
-    paddingVertical: 6,
+    paddingVertical: 0,
     zIndex: 10,
     fontFamily: 'Manrope-SemiBold',
   },
   modelImage: {
     position: 'absolute',
-    top: 0,
+    top: -0,
+    height:580,
     width: '100%',
   },
+  
   pagination: {
     position: 'absolute',
     bottom: 106,
